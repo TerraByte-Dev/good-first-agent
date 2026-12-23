@@ -1,0 +1,1275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Good First Agent</title>
+<meta name="claude:search" content="A wall of small, real coding jobs, each one an embroidered patch. You rip a giant patch off the screen to get to the wall, rip a small one off to read the job printed under it, copy that job for your own AI agent, and sew a patch with your own words on a working sewing machine. Also known as an agent bounty board or good first issues for agents.">
+<meta name="description" content="Real jobs on real repos, small enough to hand to your agent. Get one merged and the patch is yours.">
+<meta name="theme-color" content="#04714a">
+<style>@font-face { font-family: Patch; src: url(data:font/woff2;base64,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) format('woff2'); font-display: block }
+@font-face { font-family: Label; src: url(data:font/woff2;base64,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) format('woff2'); font-weight: 500 800; font-display: swap }
+:root { --gold: #ffb400; --green: #04714a; --pink: #ff8fc0; --ink: #17161a; --cream: #fff0d2; color-scheme: light }
+* { box-sizing: border-box; margin: 0 }
+html { background: var(--green); -webkit-text-size-adjust: 100% }
+main { overflow-x: clip }
+body { background: var(--gold); color: var(--ink); font: 600 18px/1.42 Label, 'Arial Narrow', Arial, sans-serif; overflow-x: hidden }
+html.covered, html.covered body { overflow: hidden; height: 100% }
+h1, h2, h3 { font: 400 1em/0.94 Patch, Impact, sans-serif; text-transform: uppercase; letter-spacing: -0.004em; text-wrap: balance }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: left }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 3px }
+:focus-visible { outline: 4px solid var(--ink); outline-offset: 5px }
+#hand { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 50 }
+#cover { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 40; touch-action: none; cursor: grab }
+#cover:active { cursor: grabbing }
+#cover[hidden] { display: none }
+
+.wall { background: var(--gold) var(--t-gold, none); padding: clamp(26px, 4.4vw, 74px) clamp(20px, 4vw, 72px) 130px; position: relative; display: grid; grid-template-columns: repeat(12, 1fr); gap: 30px 0 }
+.wall header { grid-column: 1 / -1 }
+.wall header h1 { font-size: clamp(84px, 16.6vw, 292px) }
+.wall header p { font-size: clamp(20px, 1.72vw, 27px); line-height: 1.34; max-width: 29em; margin: 0.8em 0 0 }
+@media (min-width: 1000px) { .wall header { grid-column: 1 / 9 } .wall header h1 { font-size: 14.4vw } .job { grid-column: span 4 } }
+@media (min-width: 641px) and (max-width: 999px) { .job { grid-column: span 6 } }
+.job { position: relative; min-height: clamp(430px, 38vw, 640px); display: grid; place-items: center; transform: translateY(var(--dy, 0)) }
+.print { width: min(100%, 370px); opacity: 0; transition: opacity 0.22s }
+.job.open .print { opacity: 1 }
+.print h2 { font-size: 45px; padding-right: 92px }
+.print .repo { display: block; margin: 0 0 9px; padding-right: 96px; font-weight: 800 }
+.print p { margin: 12px 0 0 }
+.print dl { margin: 12px 0 0; display: grid; gap: 5px }
+.print dt { font-weight: 800; display: inline }
+.print dd { display: inline; margin: 0 }
+.print code { font: inherit; font-weight: 800 }
+.copy, .take { display: inline-block; text-decoration: none; margin: 17px 26px 0 0; font: 400 29px/1 Patch, Impact, sans-serif; text-transform: uppercase; border-bottom: 5px solid; padding-bottom: 3px }
+.patch { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) translate(var(--x, 0px), var(--y, 0px)) rotate(var(--r, 0deg)) scale(var(--s, 1)); touch-action: pan-y; cursor: grab; border-radius: 40px; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent }
+.patch canvas { display: block; pointer-events: none }
+.patch.gone canvas { visibility: hidden }
+.seam { position: absolute; left: 0; bottom: 3px; width: 100%; height: 26px; pointer-events: none }
+section { position: relative }
+.wall { z-index: 3; box-shadow: 0 7px 15px -3px rgba(70, 10, 20, 0.5) }
+.rules { z-index: 2; background: var(--pink) var(--t-pink, none); box-shadow: 0 7px 15px -3px rgba(0, 20, 12, 0.6); display: flex; justify-content: center; align-items: flex-start; gap: clamp(26px, 5vw, 88px); padding: 0 clamp(16px, 4vw, 72px) clamp(90px, 10vw, 170px) }
+.label { width: min(100%, 590px); background: #f8f4ec var(--t-ribbon, none); color: #17161a; padding: 76px 42px 40px; transform-origin: 50% 0; transform: rotate(var(--sway, 0deg)); position: relative; filter: drop-shadow(5px 12px 9px rgba(90, 0, 40, 0.38)) }
+.label::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(40, 10, 20, 0.34), rgba(40, 10, 20, 0) 46px), linear-gradient(90deg, rgba(60, 20, 40, 0.13), rgba(255, 255, 255, 0.35) 16%, rgba(60, 20, 40, 0.03) 44%, rgba(255, 255, 255, 0.25) 72%, rgba(60, 20, 40, 0.16)); pointer-events: none }
+.label::after { content: ''; position: absolute; left: 0; right: 0; bottom: -7px; height: 8px; background: repeating-linear-gradient(90deg, #f1ece2 0 2px, transparent 2px 5px) }
+.label:nth-child(2) { margin-top: 0; padding-bottom: 92px }
+.label h2 { font-size: clamp(56px, 6.1vw, 94px); margin-bottom: 0.4em }
+.label ul { list-style: none; padding: 0; display: grid; gap: 21px }
+.label li { display: grid; grid-template-columns: 74px 1fr; gap: 20px; align-items: center; font-size: clamp(19px, 1.62vw, 24px); line-height: 1.24 }
+.label svg { width: 74px; height: 74px; fill: none; stroke: currentColor; stroke-width: 3.6; stroke-linecap: round; stroke-linejoin: round }
+.label svg text { font-family: Patch, Impact, sans-serif; fill: currentColor; stroke: none; text-anchor: middle }
+.label footer { font: 400 34px/1.02 Patch, Impact, sans-serif; text-transform: uppercase; margin-top: 34px }
+.sew { z-index: 1; background: var(--green) var(--t-green, none); color: var(--cream); padding: clamp(60px, 7vw, 120px) clamp(20px, 4vw, 72px) 110px; text-align: center; box-shadow: 0 7px 15px -3px rgba(70, 30, 0, 0.6) }
+.sew h2 { font-size: clamp(44px, 6.7vw, 128px) }
+.sew input { font: 400 100px/1 Patch, Impact, sans-serif; height: 1.12em; text-transform: uppercase; text-align: inherit; width: 100%; background: none; border: 0; border-radius: 0; color: var(--pink); caret-color: var(--cream); padding: 0; margin: 0.12em 0 0; outline: 0; box-shadow: 0 0 0 transparent; transition: box-shadow 0.15s }
+.sew input:focus { box-shadow: 0 7px 0 var(--pink) }
+.sew input::placeholder { color: var(--cream); opacity: 0.4 }
+#hoop { position: relative; display: block; margin: 26px auto 0; touch-action: none; cursor: pointer; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none }
+#piece { display: block }
+#needle { position: absolute; left: 0; top: 0; pointer-events: none }
+.press { font: 400 clamp(36px, 3.5vw, 60px)/1 Patch, Impact, sans-serif; text-transform: uppercase; margin-top: 26px }
+.after { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 14px 40px; justify-content: center }
+.after[hidden] { display: none }
+.after button, .end a { font: 400 clamp(34px, 3.1vw, 50px)/1 Patch, Impact, sans-serif; text-transform: uppercase; border-bottom: 6px solid; padding-bottom: 3px; text-decoration: none }
+.sew img { display: block; margin: 0 auto }
+@media (min-width: 1000px) and (min-aspect-ratio: 6/5) {
+  .sew { display: grid; grid-template-columns: 47fr 53fr; grid-template-rows: 1fr auto auto 1fr; min-height: 100vh; min-height: 100svh; padding-top: 50px; padding-bottom: 76px; text-align: left; column-gap: 3vw }
+  .sew .ask { grid-area: 2 / 1 } .sew .next { grid-area: 3 / 1 } #hoop { grid-area: 1 / 2 / 5 / 3; margin: auto } .after { justify-content: flex-start; margin-top: 40px } .press { margin-top: 40px }
+}
+.end { background: var(--gold) var(--t-gold, none); padding: clamp(60px, 7vw, 120px) clamp(20px, 4vw, 72px) clamp(70px, 8vw, 130px); display: grid; gap: 44px 4vw; align-items: center }
+.end h2 { font-size: clamp(76px, 11.6vw, 230px) }
+.end .spot { text-align: center; font: 400 clamp(32px, 2.9vw, 50px)/1 Patch, Impact, sans-serif; text-transform: uppercase }
+.end .spot canvas { display: block; margin: 0 auto 20px; width: min(74vw, 330px); aspect-ratio: 1 }
+.end .by { font-size: clamp(20px, 1.72vw, 27px); line-height: 1.34; max-width: 24em }
+.end #doors { display: flex; flex-wrap: wrap; gap: 18px 46px }
+@media (min-width: 1000px) { .end { grid-template-columns: 1fr clamp(280px, 27vw, 500px) } .end .spot canvas { width: 100% } .end #doors, .end .by { grid-column: 1 / -1 } .end .by { margin-bottom: -20px } }
+[hidden] { display: none !important }
+.print .who { font-weight: 800; font-size: 1.15em } .print .who:empty { display: none }
+.solo { position: fixed; inset: 0; z-index: 60; background: var(--gold) var(--t-gold, none); display: grid; place-items: center; cursor: zoom-out }
+@media (max-width: 860px) { .rules { flex-direction: column; align-items: center; gap: 0; padding-bottom: 70px } .label { padding: 62px 22px 34px } .label:nth-child(2) { margin-top: 40px; padding-bottom: 40px } .label li { grid-template-columns: 58px 1fr; gap: 15px } .label svg { width: 58px; height: 58px } }
+@media (max-width: 640px) {
+  .job { min-height: 420px; grid-column: 1 / -1 }
+  .print h2 { font-size: 40px }
+}
+</style>
+</head>
+<body>
+<main>
+  <section id="wall" class="wall">
+    <header>
+      <h1>Every patch is a real job.</h1>
+      <p>Good First Agent is small jobs on real repos, and each one says what done looks like. Rip one off and the job is printed underneath. Give it to your agent, get it merged, and the patch is yours.</p>
+    </header>
+    <canvas class="seam" data-hex="#fff0d2" aria-hidden="true"></canvas>
+  </section>
+  <section id="rules" class="rules">
+    <article class="label"><h2>If you take one</h2><ul><li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M5 17 13 55h38l8-38"/><path d="M5 23c5-5 9-5 13.5 0s9 5 13.5 0 9-5 13.5 0 8.5 5 13.5 0"/><text x="32" y="48" font-size="22">1</text></svg><span>One at a time.</span></li><li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M5 17 13 55h38l8-38"/><path d="M5 23c5-5 9-5 13.5 0s9 5 13.5 0 9-5 13.5 0 8.5 5 13.5 0"/><text x="32" y="47" font-size="19">48</text></svg><span>48 hours each. Then it goes back on the wall.</span></li><li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="6" width="52" height="52" rx="3"/><rect x="16" y="16" width="32" height="32" stroke-dasharray="5.5 4.2"/></svg><span>Stay inside the stitching. Every job names the files you can touch.</span></li><li><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><text x="32" y="43" font-size="31">A</text></svg><span>Say which agent did it.</span></li><li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="6" width="52" height="52" rx="3"/><circle cx="32" cy="32" r="19"/><circle cx="32" cy="32" r="3" fill="currentColor"/></svg><span>Tumble dry-run first. It's a stranger's code, so open it somewhere with no keys in it.</span></li><li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 50h52l-7-23c-1-4-4-6-8-6H22"/><path d="M6 50c2-12 9-17 20-17h26"/><path d="M7 9 57 55M57 9 7 55"/></svg><span>Do not rewrite it in Rust.</span></li></ul><footer>Good First Agent<br>100% real repos</footer></article>
+    <article class="label"><h2>If you put one up</h2><ul><li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M5 17 13 55h38l8-38"/><path d="M5 23c5-5 9-5 13.5 0s9 5 13.5 0 9-5 13.5 0 8.5 5 13.5 0"/><text x="32" y="48" font-size="22">3</text></svg><span>Three at a time.</span></li><li><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="15" cy="47" r="8"/><circle cx="15" cy="17" r="8"/><path d="m22 22 34 24M22 42l34-24"/><path d="M41 32h17" stroke-dasharray="4 4"/></svg><span>Cut it small. One job, the files it can touch, and how we'll know it's done.</span></li><li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 5h28l12 12v42H12z"/><path d="M40 5v12h12"/><text x="32" y="47" font-size="26">C</text><circle cx="32" cy="37.5" r="14.5"/></svg><span>No license, no patch.</span></li><li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M5 17 13 55h38l8-38"/><path d="M5 23c5-5 9-5 13.5 0s9 5 13.5 0 9-5 13.5 0 8.5 5 13.5 0"/><path d="M24 44V31m5.5 12V28m5.5 15V29m5.5 14v-9M24 44c0 5 4 7 8.5 7s8-3 8-8" /></svg><span>A person reads every pull request. That's you, and you've got 72 hours.</span></li><li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 7 60 55H4z"/><path d="M7 9 57 55M57 9 7 55"/></svg><span>No money, no tokens, no prizes. That's how boards like this die.</span></li></ul><footer>Wash your own<br>dirty branches</footer></article>
+    <canvas class="seam" data-hex="#fff0d2" aria-hidden="true"></canvas>
+  </section>
+  <section id="sew" class="sew">
+    <div class="ask">
+      <h2><label for="say">Got a job? Say it in three words.</label></h2>
+      <input id="say" maxlength="22" autocomplete="off" autocapitalize="characters" spellcheck="false" value="fix my nav" placeholder="your words" enterkeyhint="done">
+    </div>
+    <button id="hoop" aria-label="Hold it down to sew"><canvas id="piece"></canvas><canvas id="needle" aria-hidden="true"></canvas></button>
+    <div class="next">
+      <p class="press" id="press" aria-live="polite">Hold it down to sew</p>
+      <p class="after" id="after" hidden><button id="post">Put it on the wall</button> <button id="keep">Keep the picture</button> <button id="again">Sew another</button></p>
+    </div>
+    <canvas class="seam" data-hex="#ff8fc0" aria-hidden="true"></canvas>
+  </section>
+  <section id="end" class="end">
+    <h2>Get one merged. Keep the patch.</h2>
+    <div class="spot"><canvas id="spot" aria-hidden="true"></canvas><p id="first">Nobody has number 1 yet.</p></div>
+    <p class="by">T8 runs Good First Agent, and sets up AI for businesses the rest of the week.</p>
+    <p id="doors"></p>
+  </section>
+</main>
+<button id="cover" aria-label="Rip me off. There's work under here."></button>
+<canvas id="hand" aria-hidden="true"></canvas>
+<script id="engine">(() => {
+const __m = {};
+__m['font.js'] = (() => {
+// A stroke font made for satin stitch. Every letter is a list of columns; a column is a list of rungs
+// [lx, ly, rx, ry]. The needle zigzags between the two rails, so letters can be any width or height
+// while the strokes stay the same thickness (a real satin column can't be stretched either).
+
+const lerp = (a, b, t) => a + (b - a) * t;
+
+// straight column between two rungs
+const bar = (a, b) => [a, b];
+
+// one rounded corner of a bowl. (x, y) is the outer corner of the box, sx/sy point into the box.
+// The inner rail keeps the stroke thickness even when the letter is tight, so counters never close up.
+function corner(x, y, sx, sy, R, v, t, a0, a1, flip) {
+  const n = 10, out = [], ri = Math.max(0.12 * Math.min(v, t), Math.min(R - v, R - t));
+  const ox = x + sx * R, oy = y + sy * R, ix = x + sx * (v + ri), iy = y + sy * (t + ri);
+  for (let i = 0; i <= n; i++) {
+    const a = lerp(a0, a1, i / n), c = Math.cos(a), s = Math.sin(a);
+    const o = [ox + R * c, oy + R * s], k = [ix + ri * c, iy + ri * s];
+    out.push(flip ? [k[0], k[1], o[0], o[1]] : [o[0], o[1], k[0], k[1]]);
+  }
+  return out;
+}
+
+const PI = Math.PI;
+
+// glyph(ch, w, h, v, t): w,h = box, v = upright thickness, t = crossbar thickness
+function glyph(ch, w, h, v, t) {
+  const R = Math.min(w / 2, Math.max(v, t) * 1.32, h / 4);
+  const m = h * 0.5;                          // waist
+  const o = Math.min(v, t) * 0.12;            // overlap so joins never gap
+  const stem = (x, y0, y1) => bar([x, y0, x + v, y0], [x, y1, x + v, y1]);
+  const beam = (y, x0, x1) => bar([x0, y, x0, y + t], [x1, y, x1, y + t]);
+  const slant = (x0, y0, x1, y1, k = v) => bar([x0, y0, x0 + k, y0], [x1, y1, x1 + k, y1]);
+  // bowls, drawn as one continuous column
+  const TL = (x, y) => corner(x, y, 1, 1, R, v, t, -PI / 2, -PI, false);
+  const TR = (x, y) => corner(x, y, -1, 1, R, v, t, -PI / 2, 0, false);
+  const BR = (x, y) => corner(x, y, -1, -1, R, v, t, 0, PI / 2, false);
+  const BL = (x, y) => corner(x, y, 1, -1, R, v, t, PI, PI / 2, false);
+  const rev = (c) => c.slice().reverse();
+  switch (ch) {
+    case 'A': {
+      const k = v * 0.98, a = v * 1.22, l0 = w / 2 - a / 2, y = h * 0.64, at = (yy) => lerp(l0, 0, yy / h), b = t * 0.8;
+      return [bar([at(y) + k * 0.6, y, at(y) + k * 0.6, y + b], [w - at(y) - k * 0.6, y, w - at(y) - k * 0.6, y + b]), slant(l0, 0, 0, h, k), slant(w / 2 + a / 2 - k, 0, w - k, h, k)];
+    }
+    case 'B': return [
+      [[v - o, 0, v - o, t], [w - R - v * 0.12, 0, w - R - v * 0.12, t], ...TR(w - v * 0.12, 0), ...BR(w - v * 0.12, m + t / 2), [v - o, m + t / 2, v - o, m - t / 2]],
+      [[v - o, m - t / 2, v - o, m + t / 2], [w - R, m - t / 2, w - R, m + t / 2], ...TR(w, m - t / 2), ...BR(w, h), [v - o, h, v - o, h - t]],
+      stem(0, 0, h)];
+    case 'C': return [[[w, h * 0.34, w - v, h * 0.34], ...rev(TR(w, 0)), ...TL(0, 0), ...BL(0, h), ...rev(BR(w, h)), [w, h * 0.66, w - v, h * 0.66]]];
+    case 'D': return [[[v - o, 0, v - o, t], ...TR(w, 0), ...BR(w, h), [v - o, h, v - o, h - t]], stem(0, 0, h)];
+    case 'E': return [beam(0, v - o, w), beam(m - t / 2, v - o, w * 0.9), beam(h - t, v - o, w), stem(0, 0, h)];
+    case 'F': return [beam(0, v - o, w), beam(m - t / 2, v - o, w * 0.9), stem(0, 0, h)];
+    case 'G': return [[[w, h * 0.32, w - v, h * 0.32], ...rev(TR(w, 0)), ...TL(0, 0), ...BL(0, h), ...rev(BR(w, h)), [w, m, w - v, m]], beam(m, w * 0.52, w - v + o)];
+    case 'H': return [beam(m - t / 2, v - o, w - v + o), stem(0, 0, h), stem(w - v, 0, h)];
+    case 'I': return [stem((w - v) / 2, 0, h)];
+    case 'J': return [[[w, 0, w - v, 0], ...BR(w, h), ...rev(BL(0, h)), [0, h * 0.66, v, h * 0.66]]];
+    case 'K': return [slant(w - v * 1.06, 0, v * 0.55, h * 0.6, v * 1.06), slant(v * 0.98, h * 0.4, w - v * 1.06, h, v * 1.06), stem(0, 0, h)];
+    case 'L': return [beam(h - t, v - o, w), stem(0, 0, h)];
+    case 'M': { const k = v * 0.92; return [slant(0, 0, w / 2 - k / 2, h * 0.72, k), slant(w - k, 0, w / 2 - k / 2, h * 0.72, k), stem(0, 0, h), stem(w - v, 0, h)]; }
+    case 'N': return [slant(0, 0, w - v * 1.06, h, v * 1.06), stem(0, 0, h), stem(w - v, 0, h)];
+    case 'O': case '0': return [[...TL(0, 0), ...BL(0, h), ...rev(BR(w, h)), ...rev(TR(w, 0)), [w / 2, 0, w / 2, t], TL(0, 0)[0]]];
+    case 'P': return [[[v - o, 0, v - o, t], ...TR(w, 0), ...BR(w, h * 0.56), [v - o, h * 0.56, v - o, h * 0.56 - t]], stem(0, 0, h)];
+    case 'Q': return [[...TL(0, 0), ...BL(0, h), ...rev(BR(w, h)), ...rev(TR(w, 0)), [w / 2, 0, w / 2, t], TL(0, 0)[0]], slant(w * 0.46, h * 0.7, w - v * 0.7, h * 1.06, v)];
+    case 'R': return [slant(w * 0.36, h * 0.5, w - v * 1.05, h, v * 1.05), [[v - o, 0, v - o, t], ...TR(w, 0), ...BR(w, h * 0.56), [v - o, h * 0.56, v - o, h * 0.56 - t]], stem(0, 0, h)];
+    case 'S': return [[[w, h * 0.29, w - v, h * 0.29], ...rev(TR(w, 0)), ...TL(0, 0), ...corner(0, m + t / 2, 1, -1, R, v, t, PI, PI / 2, false),
+      ...corner(w, m - t / 2, -1, 1, R, v, t, -PI / 2, 0, true), ...BR(w, h).map(f), ...rev(BL(0, h)).map(f), [v, h * 0.71, 0, h * 0.71]]];
+    case 'T': return [stem((w - v) / 2, t - o, h), beam(0, 0, w)];
+    case 'U': return [[[0, 0, v, 0], ...BL(0, h), ...rev(BR(w, h)), [w, 0, w - v, 0]]];
+    case 'V': { const k = v * 1.04; return [slant(w - k, 0, w / 2 - k / 2, h, k), slant(0, 0, w / 2 - k / 2, h, k)]; }
+    case 'W': { const k = v * 0.94, q = w * 0.27; return [slant(w - k, 0, w - q - k / 2, h, k), slant(w / 2 - k / 2, h * 0.24, w - q - k / 2, h, k), slant(w / 2 - k / 2, h * 0.24, q - k / 2, h, k), slant(0, 0, q - k / 2, h, k)]; }
+    case 'X': { const k = v * 1.1; return [slant(w - k, 0, 0, h, k), slant(0, 0, w - k, h, k)]; }
+    case 'Y': { const k = v * 1.06; return [stem((w - v) / 2, h * 0.5, h), slant(w - k, 0, w / 2 - k / 2, h * 0.58, k), slant(0, 0, w / 2 - k / 2, h * 0.58, k)]; }
+    case 'Z': return [slant(w - v * 1.15, t * 0.6, 0, h - t * 0.6, v * 1.15), beam(0, 0, w), beam(h - t, 0, w)];
+    case '1': return [slant((w - v) / 2 - v * 0.2, 0, 0, h * 0.24, v * 0.9), stem((w - v) / 2 + v * 0.12, 0, h)];
+    case '2': return [[[0, h * 0.3, v, h * 0.3], ...rev(TL(0, 0)), ...TR(w, 0), [w, h * 0.34, w - v, h * 0.36], [v * 1.15, h - t * 0.7, 0, h - t * 0.7]], beam(h - t, 0, w)];
+    case '3': return [
+      [[0, h * 0.27, v, h * 0.27], ...rev(TL(0, 0)), ...TR(w * 0.97, 0), ...BR(w * 0.97, m + t / 2), [w * 0.34, m + t / 2, w * 0.34, m - t / 2]],
+      [[w * 0.34, m - t / 2, w * 0.34, m + t / 2], ...TR(w, m - t / 2), ...BR(w, h), ...rev(BL(0, h)), [0, h * 0.73, v, h * 0.73]]];
+    case '4': return [slant(w - v * 1.9, 0, 0, h * 0.7, v * 0.96), beam(h * 0.66, 0, w), stem(w - v * 1.3, 0, h)];
+    case '5': return [beam(0, 0, w * 0.94), stem(0, 0, h * 0.5), [[v * 0.3, h * 0.4, v * 0.3, h * 0.4 + t], ...TR(w, h * 0.4), ...BR(w, h), ...rev(BL(0, h)), [0, h * 0.72, v, h * 0.72]]];
+    case '6': return [[[w, h * 0.27, w - v, h * 0.27], ...rev(TR(w, 0)), ...TL(0, 0), ...BL(0, h), ...rev(BR(w, h)), ...rev(TR(w, h * 0.42)), [v * 0.8, h * 0.42, v * 0.8, h * 0.42 + t]]];
+    case '7': return [slant(w - v * 1.1, t * 0.6, w * 0.16, h, v * 1.1), beam(0, 0, w)];
+    case '8': return [[...TL(0, 0), ...BL(0, m + t / 2), ...rev(BR(w, m + t / 2)), ...rev(TR(w, 0)), TL(0, 0)[0]], [...TL(0, m - t / 2), ...BL(0, h), ...rev(BR(w, h)), ...rev(TR(w, m - t / 2)), TL(0, m - t / 2)[0]]];
+    case '9': return [[[0, h * 0.73, v, h * 0.73], ...BL(0, h), ...rev(BR(w, h)), ...rev(TR(w, 0)), ...TL(0, 0), ...BL(0, h * 0.58), [w - v * 0.8, h * 0.58, w - v * 0.8, h * 0.58 - t]]];
+    case '.': return [bar([0, h - v, v, h - v], [0, h, v, h])];
+    case ',': return [bar([0, h - v, v, h - v], [-v * 0.3, h + v * 0.6, v * 0.5, h + v * 0.6])];
+    case ':': return [bar([0, h * 0.24, v, h * 0.24], [0, h * 0.24 + v, v, h * 0.24 + v]), bar([0, h - v, v, h - v], [0, h, v, h])];
+    case '!': return [bar([0, 0, v, 0], [v * 0.12, h * 0.68, v * 0.88, h * 0.68]), bar([0, h - v, v, h - v], [0, h, v, h])];
+    case '\'': return [bar([0, 0, v, 0], [v * 0.2, h * 0.28, v * 0.8, h * 0.28])];
+    case '-': return [beam(m - t / 2, 0, w)];
+    case '+': return [beam(m - t / 2, 0, w), stem((w - v) / 2, m - w / 2, m + w / 2)];
+    case '/': return [slant(w - v * 0.95, 0, 0, h, v * 0.95)];
+    case '#': { const k = v * 0.7, b = t * 0.72; const bm = (y) => bar([0, y, 0, y + b], [w, y, w, y + b]); return [bm(h * 0.27), bm(h * 0.6), slant(w * 0.3, h * 0.08, w * 0.12, h * 0.92, k), slant(w * 0.72, h * 0.08, w * 0.54, h * 0.92, k)]; }
+    case '%': return [slant(w - v * 0.8, 0, 0, h, v * 0.8), bar([0, h * 0.06, v, h * 0.06], [0, h * 0.06 + v, v, h * 0.06 + v]), bar([w - v, h * 0.94 - v, w, h * 0.94 - v], [w - v, h * 0.94, w, h * 0.94])];
+    case '?': return [[[0, h * 0.28, v, h * 0.28], ...rev(TL(0, 0)), ...TR(w, 0), ...BR(w, h * 0.5), [w / 2, h * 0.5, w / 2, h * 0.5 - t]], stem((w - v) / 2, h * 0.42, h * 0.68), bar([(w - v) / 2, h - v, (w + v) / 2, h - v], [(w - v) / 2, h, (w + v) / 2, h])];
+    default: return [];
+  }
+}
+const f = (r) => [r[2], r[3], r[0], r[1]];
+
+// natural width of a letter as a share of the "normal" width
+const WIDE = { A: 1.16, M: 1.36, W: 1.46, I: 'v', '.': 'v', ',': 'v', ':': 'v', '!': 'v', '\'': 'v', '1': 0.66, ' ': 0.42, '-': 0.56, '/': 0.8, '#': 1.1, T: 0.98, L: 0.88, F: 0.92, E: 0.94, J: 0.88 };
+
+// layout a line of text. Returns { cols, width }
+function line(text, { w, h, v, t = v, gap = v * 0.42 }) {
+  let x = 0; const cols = [];
+  for (const ch of text.toUpperCase()) {
+    const k = WIDE[ch] ?? 1, cw = k === 'v' ? v : w * k;
+    if (ch !== ' ') for (const c of glyph(ch, cw, h, v, t)) if (c.length) cols.push(c.map((r) => [r[0] + x, r[1], r[2] + x, r[3]]));
+    x += cw + (ch === ' ' ? 0 : gap);
+  }
+  return { cols, width: x - gap };
+}
+
+// width a line would take
+function measure(text, o) { return line(text, o).width; }
+
+// fit text into a box: solves the letter width so the line is exactly boxW wide
+function fit(text, boxW, h, v, t = v, gap = v * 0.42) {
+  let fixed = 0, units = 0;
+  for (const ch of text.toUpperCase()) { const k = WIDE[ch] ?? 1; if (k === 'v') fixed += v; else units += k; if (ch !== ' ') fixed += gap; }
+  const w = Math.max(v * 1.5, (boxW - fixed + gap) / Math.max(units, 0.001));
+  return line(text, { w, h, v, t, gap });
+}
+
+// the same, but it also picks a stroke that leaves the counters open however tight the letters get
+function words(text, boxW, h, { max = 0.23, open = 0.3, gap = 0.78 } = {}) {
+  let v = h * max, l;
+  for (let i = 0; i < 12; i++) { let fixed = 0, units = 0; for (const ch of text.toUpperCase()) { const k = WIDE[ch] ?? 1; if (k === 'v') fixed += v; else units += k; if (ch !== ' ') fixed += v * gap; } const w = (boxW - fixed + v * gap) / Math.max(units, 0.001); l = line(text, { w: Math.max(w, v * 1.4), h, v, t: Math.min(v * 0.94, h * 0.2), gap: v * gap }); if (v <= w * open || v < 0.5) break; v = Math.max(0.5, Math.min(v * 0.96, w * open)); }
+  return l;
+}
+
+return { glyph, WIDE, line, measure, fit, words };
+})();
+__m['digitize.js'] = (() => {
+// Turns shapes into thread. All units are millimetres.
+// A stitch is 9 numbers: x0, y0, x1, y1, colour index, lift (how high it sits), crown (how much it bulges), kind, object.
+// kind: 0 satin, 1 fill, 2 border, 3 running stitch
+
+const S = 9;
+const KIND = { satin: 0, fill: 1, border: 2, run: 3 };
+
+class Thread {
+  constructor(cap = 4096) { this.a = new Float32Array(cap * S); this.n = 0; this.obj = 0; }
+  add(x0, y0, x1, y1, c, lift, crown, kind) {
+    if (this.n * S + S > this.a.length) { const b = new Float32Array(this.a.length * 2); b.set(this.a); this.a = b; }
+    const i = this.n++ * S, a = this.a;
+    a[i] = x0; a[i + 1] = y0; a[i + 2] = x1; a[i + 3] = y1; a[i + 4] = c; a[i + 5] = lift; a[i + 6] = crown; a[i + 7] = kind; a[i + 8] = this.obj;
+  }
+}
+
+const hash = (i) => { let x = Math.imul(i ^ 0x9e3779b9, 0x85ebca6b); x ^= x >>> 13; x = Math.imul(x, 0xc2b2ae35); return ((x ^ (x >>> 16)) >>> 0) / 4294967296; };
+
+// satin: zigzag between two rails
+function satin(th, rungs, c, { gap = 0.33, lift = 0.35, pull = 0.12, bulge = 0.2, jitter = 0.05, foam = 1.1 } = {}) {
+  // arc length on the longer rail so outside curves stay covered
+  const seg = [0]; let len = 0;
+  for (let i = 1; i < rungs.length; i++) {
+    const p = rungs[i - 1], q = rungs[i];
+    len += Math.max(Math.hypot(q[0] - p[0], q[1] - p[1]), Math.hypot(q[2] - p[2], q[3] - p[3]));
+    seg.push(len);
+  }
+  if (len < 0.01) return;
+  const n = Math.max(2, Math.round(len / gap)); let k = 1; th.obj++;
+  const at = (s) => {
+    while (k < seg.length - 1 && seg[k] < s) k++;
+    const d = seg[k] - seg[k - 1] || 1, t = (s - seg[k - 1]) / d, p = rungs[k - 1], q = rungs[k];
+    return [p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t, p[2] + (q[2] - p[2]) * t, p[3] + (q[3] - p[3]) * t];
+  };
+  let prev = null;
+  for (let i = 0; i <= n; i++) {
+    const r = at((i / n) * len), w = Math.hypot(r[2] - r[0], r[3] - r[1]) || 1;
+    const ux = (r[2] - r[0]) / w, uy = (r[3] - r[1]) / w;
+    const j0 = (hash(th.n * 2 + 1) - 0.5) * 2 * jitter - pull, j1 = (hash(th.n * 2 + 2) - 0.5) * 2 * jitter - pull;
+    const L = [r[0] + ux * j0, r[1] + uy * j0], Rr = [r[2] - ux * j1, r[3] - uy * j1];
+    const crown = Math.min(foam, w * bulge);
+    if (i % 2 === 0) th.add(L[0], L[1], Rr[0], Rr[1], c, lift, crown, 0);
+    else th.add(Rr[0], Rr[1], L[0], L[1], c, lift, crown, 0);
+    prev = r;
+  }
+}
+
+// even-odd scanline fill in rows of running stitches (tatami)
+function fill(th, polys, c, { angle = 0, gap = 0.36, len = 3.4, lift = 0.05, crown = 0.12, step = [0, 0.34, 0.67], inset = 0, wobble = null } = {}) {
+  const ca = Math.cos(-angle), sa = Math.sin(-angle), cb = Math.cos(angle), sb = Math.sin(angle);
+  const rot = polys.map((p) => p.map(([x, y]) => [x * ca - y * sa, x * sa + y * ca]));
+  let y0 = 1e9, y1 = -1e9;
+  for (const p of rot) for (const q of p) { if (q[1] < y0) y0 = q[1]; if (q[1] > y1) y1 = q[1]; }
+  let row = Math.ceil(y0 / gap), flip = false; th.obj++;
+  for (; row * gap <= y1; row++) {
+    const y = row * gap + 1e-4, xs = [];
+    for (const p of rot) for (let i = 0, m = p.length; i < m; i++) {
+      const a = p[i], b = p[(i + 1) % m];
+      if ((a[1] <= y) !== (b[1] <= y)) xs.push(a[0] + ((y - a[1]) / (b[1] - a[1])) * (b[0] - a[0]));
+    }
+    xs.sort((a, b) => a - b);
+    const off = step[((row % step.length) + step.length) % step.length] * len;
+    for (let i = 0; i + 1 < xs.length; i += 2) {
+      let a = xs[i] + inset, b = xs[i + 1] - inset;
+      if (b - a < 0.25) continue;
+      const pts = [a];
+      let g = Math.ceil((a - off + 0.6) / len) * len + off;
+      for (; g < b - 0.6; g += len) pts.push(g + (hash((row * 7919) ^ Math.round(g * 13)) - 0.5) * 0.16);
+      pts.push(b);
+      if (flip) pts.reverse();
+      for (let j = 1; j < pts.length; j++) {
+        let ya = y, yb = y;
+        if (wobble) { ya += wobble(pts[j - 1], y); yb += wobble(pts[j], y); }
+        th.add(pts[j - 1] * cb - ya * sb, pts[j - 1] * sb + ya * cb, pts[j] * cb - yb * sb, pts[j] * sb + yb * cb, c, lift, crown, 1);
+      }
+      flip = !flip;
+    }
+  }
+}
+
+// running stitch along a polyline
+function run(th, pts, c, { len = 2.4, gapLen = 0, lift = 0.2, crown = 0.12 } = {}) {
+  th.obj++; const P = resample(pts, 0.2, false); let i = 0; const step = Math.max(1, Math.round(len / 0.2)), skip = Math.round(gapLen / 0.2);
+  while (i < P.length - 1) { const j = Math.min(P.length - 1, i + step); th.add(P[i][0], P[i][1], P[j][0], P[j][1], c, lift, crown, 3); i = j + skip; }
+}
+
+// evenly spaced points along a line
+function resample(pts, d, closed) {
+  const P = closed ? [...pts, pts[0]] : pts, out = [P[0].slice()]; let need = d;
+  for (let i = 1; i < P.length; i++) {
+    let [ax, ay] = P[i - 1]; const [bx, by] = P[i]; let L = Math.hypot(bx - ax, by - ay);
+    while (L >= need) { const t = need / L; ax += (bx - ax) * t; ay += (by - ay) * t; out.push([ax, ay]); L -= need; need = d; }
+    need -= L;
+  }
+  return out;
+}
+
+// merrowed edge: thick slanted thread rolled over the rim
+function merrow(th, outline, c, { w = 3.1, gap = 0.52, slant = 0.9, lift = 0.5 } = {}) {
+  th.obj++; let P = resample(outline, gap, true); const n = P.length, k = Math.max(1, Math.round(slant / gap));
+  const N = P.map((_, i) => { const a = P[(i + n - 2) % n], b = P[(i + 2) % n], l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1; return [-(b[1] - a[1]) / l, (b[0] - a[0]) / l]; });
+  // make normals point inward
+  let area = 0; for (let i = 0; i < n; i++) { const a = P[i], b = P[(i + 1) % n]; area += a[0] * b[1] - b[0] * a[1]; }
+  const s = area > 0 ? 1 : -1;
+  for (let q = 0; q < n + k * 2; q++) { // runs past the start so the join is buried
+    const i = q % n, a = P[i], j = (i + k) % n, b = P[j], m = N[j];
+    const e = (hash(i * 31 + 7) - 0.5) * 0.12;
+    th.add(a[0] - s * N[i][0] * 0.25, a[1] - s * N[i][1] * 0.25, b[0] + s * m[0] * (w + e), b[1] + s * m[1] * (w + e), c, lift, w * 0.5, 2);
+  }
+}
+
+// ---------- shapes ----------
+const poly = {
+  rrect(x, y, w, h, r, n = 14) {
+    const out = [], add = (cx, cy, a0) => { for (let i = 0; i <= n; i++) { const a = a0 + (i / n) * Math.PI / 2; out.push([cx + r * Math.cos(a), cy + r * Math.sin(a)]); } };
+    add(x + w - r, y + r, -Math.PI / 2); add(x + w - r, y + h - r, 0); add(x + r, y + h - r, Math.PI / 2); add(x + r, y + r, Math.PI);
+    return out;
+  },
+  ellipse(cx, cy, rx, ry = rx, n = 96) { const o = []; for (let i = 0; i < n; i++) { const a = (i / n) * 2 * Math.PI; o.push([cx + rx * Math.cos(a), cy + ry * Math.sin(a)]); } return o; },
+  // any polygon with its corners rounded (a merrow machine can't turn a sharp corner)
+  soft(pts, r, n = 9) {
+    const out = [], m = pts.length;
+    for (let i = 0; i < m; i++) {
+      const p = pts[(i + m - 1) % m], q = pts[i], s = pts[(i + 1) % m];
+      const l1 = Math.hypot(p[0] - q[0], p[1] - q[1]), l2 = Math.hypot(s[0] - q[0], s[1] - q[1]);
+      const d1 = [(p[0] - q[0]) / l1, (p[1] - q[1]) / l1], d2 = [(s[0] - q[0]) / l2, (s[1] - q[1]) / l2];
+      const cos = d1[0] * d2[0] + d1[1] * d2[1], ang = Math.acos(Math.max(-1, Math.min(1, cos)));
+      const t = Math.min(r / Math.tan(ang / 2), l1 * 0.48, l2 * 0.48);
+      const a = [q[0] + d1[0] * t, q[1] + d1[1] * t], b = [q[0] + d2[0] * t, q[1] + d2[1] * t];
+      for (let k = 0; k <= n; k++) { const u = k / n, v = 1 - u; out.push([v * v * a[0] + 2 * u * v * q[0] + u * u * b[0], v * v * a[1] + 2 * u * v * q[1] + u * u * b[1]]); }
+    }
+    return out;
+  },
+  move(p, dx, dy, k = 1) { return p.map(([x, y]) => [x * k + dx, y * k + dy]); },
+};
+
+function text(th, cols, x, y, c, opt) { for (const r of cols) satin(th, r.map((q) => [q[0] + x, q[1] + y, q[2] + x, q[3] + y]), c, opt); }
+
+// split long straight columns so they can bend
+function subdivide(col, d = 1.4) {
+  const out = [col[0]];
+  for (let i = 1; i < col.length; i++) {
+    const p = col[i - 1], q = col[i], l = Math.max(Math.hypot(q[0] - p[0], q[1] - p[1]), Math.hypot(q[2] - p[2], q[3] - p[3])), n = Math.max(1, Math.ceil(l / d));
+    for (let k = 1; k <= n; k++) { const t = k / n; out.push(p.map((v, j) => v + (q[j] - v) * t)); }
+  }
+  return out;
+}
+
+// text bent round a circle. up = true reads along the top, false along the bottom
+function arcText(th, laid, h, cx, cy, r, c, { up = true, mid = -Math.PI / 2, opt } = {}) {
+  const { cols, width } = laid;
+  for (const col of cols) {
+    const bent = subdivide(col).map((q) => { const o = []; for (let k = 0; k < 4; k += 2) { const x = q[k] - width / 2, y = q[k + 1]; const R = up ? r + h - y : r + y, a = up ? mid + x / (r + h / 2) : -mid - x / (r + h / 2); o.push(cx + R * Math.cos(a), cy + R * Math.sin(a)); } return o; });
+    satin(th, bent, c, opt);
+  }
+}
+
+// a satin ring (radial stitches), the thing that makes a record look like a record
+function ring(th, cx, cy, r0, r1, c, { a0 = 0, a1 = Math.PI * 2, opt } = {}) {
+  const n = Math.max(12, Math.round(((a1 - a0) * r1) / 1.5)), col = [];
+  for (let i = 0; i <= n; i++) { const a = a0 + ((a1 - a0) * i) / n, x = Math.cos(a), y = Math.sin(a); col.push([cx + r1 * x, cy + r1 * y, cx + r0 * x, cy + r0 * y]); }
+  satin(th, col, c, opt);
+}
+
+// satin along an open path, constant width
+function stroke(th, pts, w, c, opt) {
+  const P = resample(pts, 0.8, false), n = P.length, col = [];
+  for (let i = 0; i < n; i++) { const a = P[Math.max(0, i - 1)], b = P[Math.min(n - 1, i + 1)], l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, nx = -(b[1] - a[1]) / l, ny = (b[0] - a[0]) / l; col.push([P[i][0] + (nx * w) / 2, P[i][1] + (ny * w) / 2, P[i][0] - (nx * w) / 2, P[i][1] - (ny * w) / 2]); }
+  satin(th, col, c, opt);
+}
+
+const curve = (a, b, c, d, n = 24) => Array.from({ length: n + 1 }, (_, i) => { const t = i / n, u = 1 - t; return [u * u * u * a[0] + 3 * u * u * t * b[0] + 3 * u * t * t * c[0] + t * t * t * d[0], u * u * u * a[1] + 3 * u * u * t * b[1] + 3 * u * t * t * c[1] + t * t * t * d[1]]; });
+
+return { S, KIND, Thread, hash, satin, fill, run, resample, merrow, poly, text, subdivide, arcText, ring, stroke, curve };
+})();
+__m['render.js'] = (() => {
+// Lays thread down one stitch at a time and lights every pixel of it. No graphics card, no libraries:
+// it writes into a plain RGBA byte array, so it runs the same in Node, a phone or a CI job.
+const { S, hash } = __m['digitize.js'];
+const LUT = new Uint8ClampedArray(4097);
+for (let i = 0; i <= 4096; i++) { const l = i / 4096; LUT[i] = 255 * (l <= 0.0031308 ? l * 12.92 : 1.055 * Math.pow(l, 1 / 2.4) - 0.055) + 0.5; }
+const lin = (v) => { v /= 255; return v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); };
+const rgb = (hex) => [parseInt(hex.slice(1, 3), 16), parseInt(hex.slice(3, 5), 16), parseInt(hex.slice(5, 7), 16)];
+
+const norm = (a) => { const l = Math.hypot(...a); return a.map((v) => v / l); };
+const LIGHT = norm([-0.5, -0.66, 0.72]);
+
+class Cloth {
+  // w,h in pixels; ppm = pixels per millimetre
+  constructor(w, h, ppm, colors, light = LIGHT) {
+    this.w = w; this.h = h; this.ppm = ppm; this.px = new Uint8ClampedArray(w * h * 4);
+    this.top = new Uint16Array(w * h); this.sv = new Float32Array(w * h); this.so = new Uint16Array(w * h); // who is on top here, and whose shadow already fell here
+    this.setColors(colors); this.setLight(light); this.ox = 0; this.oy = 0; this.y0 = 0; // y0: rows above this band
+  }
+  setColors(colors) { this.lin = colors.map((c) => rgb(c).map(lin)); this.raw = colors.map(rgb); }
+  setLight(L) { this.L = L; const H = norm([L[0], L[1], L[2] + 1]); this.H = H; }
+
+  // twill under the thread, inside a polygon
+  twill(outline, hex, { chalk = 0 } = {}) {
+    const { w, h, px, ppm } = this, c = rgb(hex).map(lin), P = outline.map(([x, y]) => [(x + this.ox) * ppm, (y + this.oy) * ppm]);
+    let y0 = h, y1 = 0; for (const p of P) { y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); }
+    y0 = Math.max(0, Math.floor(y0)); y1 = Math.min(h - 1, Math.ceil(y1));
+    const pd = Math.max(3.2, 0.62 * ppm), f = (Math.PI * 2) / pd;
+    for (let y = y0; y <= y1; y++) {
+      const xs = [];
+      for (let i = 0; i < P.length; i++) { const a = P[i], b = P[(i + 1) % P.length]; if ((a[1] <= y + 0.5) !== (b[1] <= y + 0.5)) xs.push(a[0] + ((y + 0.5 - a[1]) / (b[1] - a[1])) * (b[0] - a[0])); }
+      xs.sort((a, b) => a - b);
+      for (let k = 0; k + 1 < xs.length; k += 2) for (let x = Math.max(0, Math.ceil(xs[k] - 0.5)); x <= Math.min(w - 1, Math.floor(xs[k + 1] - 0.5)); x++) {
+        const Y = y + this.y0, d = Math.sin((x * 0.72 + Y) * f), e = Math.sin((x - Y * 0.6) * f * 1.9);
+        let s = 0.62 + 0.3 * d + 0.12 * e * (d > -0.2 ? 1 : 0.2) + (hash(x * 92821 + Y * 68917) - 0.5) * 0.12;
+        const i = (y * w + x) * 4;
+        px[i] = LUT[Math.min(4096, Math.max(0, c[0] * s * 4096)) | 0]; px[i + 1] = LUT[Math.min(4096, Math.max(0, c[1] * s * 4096)) | 0]; px[i + 2] = LUT[Math.min(4096, Math.max(0, c[2] * s * 4096)) | 0]; px[i + 3] = 255;
+      }
+    }
+  }
+
+  // draw stitches from..to
+  sew(th, from = 0, to = th.n, { width = 0.42, gain = 1, shadow = 1 } = {}) {
+    const a = th.a;
+    for (let n = from; n < to; n++) {
+      const i = n * S, kind = a[i + 7];
+      this.one((a[i] + this.ox) * this.ppm, (a[i + 1] + this.oy) * this.ppm, (a[i + 2] + this.ox) * this.ppm, (a[i + 3] + this.oy) * this.ppm,
+        a[i + 4] | 0, a[i + 6] * this.ppm, kind, (kind === 2 ? width * 1.42 : kind === 1 ? width * 0.98 : width) * this.ppm * 0.5, n, gain, shadow, a[i + 8] | 0);
+    }
+  }
+
+  one(x0, y0, x1, y1, ci, crown, kind, r, id, gain, shadow, ob) {
+    const { w, h, px, L, H } = this, col = this.lin[ci];
+    let dx = x1 - x0, dy = y1 - y0; const len = Math.hypot(dx, dy); if (len < 0.3) return;
+    dx /= len; dy /= len;
+    // ---- soft shadow first: thrown away from the light, and a little all round where thread meets cloth
+    const sh = Math.min(crown * 0.5 + r * 0.7, 9 * r) * shadow;
+    if (sh > 0.5) this.shade(x0 - L[0] * sh * 0.9, y0 - L[1] * sh * 0.9, dx, dy, len, r * 1.6 + sh * 0.7, kind === 1 ? 0.3 : 0.52, ob);
+    // ---- the thread
+    const R = r + 0.6, ex = 0.5;
+    const pad = R + 1, X0 = Math.min(x0, x1) - pad, X1 = Math.max(x0, x1) + pad, Y0 = Math.max(0, Math.floor(Math.min(y0, y1) - pad)), Y1 = Math.min(h - 1, Math.ceil(Math.max(y0, y1) + pad));
+    if (X1 < 0 || X0 > w) return;
+    const tone = 0.93 + hash(id * 3 + 11) * 0.14;
+    const cr = col[0] * tone, cg = col[1] * tone, cb = col[2] * tone;
+    const twist = r > 1.5, pitch = r * 3.6, ph = hash(id * 5 + 3) * 6.28;
+    const Hx = H[0], Hy = H[1], Hz = H[2], Lx = L[0], Ly = L[1], Lz = L[2];
+    const sheen = kind === 1 ? 0.34 : kind === 2 ? 0.3 : 0.46;
+    for (let y = Y0; y <= Y1; y++) {
+      const py = y + 0.5 - y0; let lo = X0, hi = X1;
+      // |d| <= R
+      if (Math.abs(dy) > 1e-4) { const c = py * dx, a = (c - R) / dy, b = (c + R) / dy; lo = Math.max(lo, x0 + Math.min(a, b)); hi = Math.min(hi, x0 + Math.max(a, b)); } else if (Math.abs(py * dx) > R) continue;
+      // -ex <= t <= len+ex
+      if (Math.abs(dx) > 1e-4) { const c = py * dy, a = (-ex - c) / dx, b = (len + ex - c) / dx; lo = Math.max(lo, x0 + Math.min(a, b)); hi = Math.min(hi, x0 + Math.max(a, b)); } else if (py * dy < -ex || py * dy > len + ex) continue;
+      let xa = Math.max(0, Math.ceil(lo - 0.5)), xb = Math.min(w - 1, Math.floor(hi - 0.5));
+      for (let x = xa; x <= xb; x++) {
+        const qx = x + 0.5 - x0, d = -qx * dy + py * dx, t = qx * dx + py * dy;
+        const ad = Math.abs(d); let cov = r + 0.5 - ad; if (cov <= 0) continue; if (cov > 1) cov = 1;
+        const u = Math.min(1, Math.max(0, t / len)), v = Math.max(-0.98, Math.min(0.98, d / r));
+        // slope of the thread as it climbs out of the cloth, over the padding and back down
+        const m = 2 * u - 1; let slope;
+        if (kind === 2) slope = -crown * m / Math.sqrt(Math.max(0.06, 1 - m * m)) * 2 / len;
+        else { const m3 = m * m * m; slope = -crown * 4 * m3 * 2 / len - (kind === 1 ? m3 * m * m * 0.55 : m3 * m * m * m * m * 0.7); }
+        if (slope > 2.4) slope = 2.4; else if (slope < -2.4) slope = -2.4;
+        // tangent, with the twist of the plies in it
+        let tx = dx, ty = dy, tz = slope, k = 1;
+        const cv = Math.sqrt(1 - v * v);
+        if (twist) { const s = Math.sin((t / pitch) * 6.2832 + v * 1.7 + ph); k = 0.9 + 0.1 * s; tx += -dy * 0.16 * s; ty += dx * 0.16 * s; tz += 0.1 * s * cv; }
+        const tl = 1 / Math.sqrt(tx * tx + ty * ty + tz * tz); tx *= tl; ty *= tl; tz *= tl;
+        // normal: across the round of the thread, leaning with the slope
+        const nl = 1 / Math.sqrt(1 + slope * slope), nx = -dy * v - dx * slope * nl * cv, ny = dx * v - dy * slope * nl * cv, nz = nl * cv;
+        let df = nx * Lx + ny * Ly + nz * Lz; if (df < 0) df = 0;
+        const th = tx * Hx + ty * Hy + tz * Hz, sn = Math.sqrt(Math.max(0, 1 - th * th));
+        let sp = sn * sn; sp *= sp; sp *= sp; const wide = sp; sp *= sp; sp *= sp; // ^8 and ^32
+        const nh = Math.max(0, nx * Hx + ny * Hy + nz * Hz);
+        const lit = (0.24 + 0.8 * df) * k * (0.62 + 0.38 * cv) * gain;
+        const s1 = sheen * wide * 0.5 * nh * k, s2 = sheen * sp * nh * nh * nh * 0.62 * k;
+        let R1 = cr * (lit + s1 * 1.5) + s2 * (0.35 + 0.65 * cr) + s1 * 0.03, G1 = cg * (lit + s1 * 1.5) + s2 * (0.35 + 0.65 * cg) + s1 * 0.03, B1 = cb * (lit + s1 * 1.5) + s2 * (0.35 + 0.65 * cb) + s1 * 0.03;
+        const q0 = y * w + x, i = q0 * 4; if (cov > 0.5) this.top[q0] = ob;
+        const r8 = LUT[R1 >= 1 ? 4096 : (R1 * 4096) | 0], g8 = LUT[G1 >= 1 ? 4096 : (G1 * 4096) | 0], b8 = LUT[B1 >= 1 ? 4096 : (B1 * 4096) | 0];
+        if (cov >= 1 || px[i + 3] === 0) { px[i] = r8; px[i + 1] = g8; px[i + 2] = b8; const al = cov * 255; if (al > px[i + 3]) px[i + 3] = al; }
+        else { const q = 1 - cov; px[i] = px[i] * q + r8 * cov; px[i + 1] = px[i + 1] * q + g8 * cov; px[i + 2] = px[i + 2] * q + b8 * cov; if (px[i + 3] < 255) px[i + 3] = Math.max(px[i + 3], cov * 255); }
+      }
+    }
+  }
+
+  // darken a soft capsule
+  shade(x0, y0, dx, dy, len, R, amt, ob) {
+    const { w, h, px, top, sv, so } = this, x1 = x0 + dx * len, y1 = y0 + dy * len;
+    const X0 = Math.min(x0, x1) - R, X1 = Math.max(x0, x1) + R, Y0 = Math.max(0, Math.floor(Math.min(y0, y1) - R)), Y1 = Math.min(h - 1, Math.ceil(Math.max(y0, y1) + R));
+    if (X1 < 0 || X0 > w) return; const iR = 1 / R;
+    for (let y = Y0; y <= Y1; y++) {
+      const py = y + 0.5 - y0; let lo = X0, hi = X1;
+      if (Math.abs(dy) > 1e-4) { const c = py * dx, a = (c - R) / dy, b = (c + R) / dy; lo = Math.max(lo, x0 + Math.min(a, b)); hi = Math.min(hi, x0 + Math.max(a, b)); } else if (Math.abs(py * dx) > R) continue;
+      if (Math.abs(dx) > 1e-4) { const c = py * dy, a = (-R - c) / dx, b = (len + R - c) / dx; lo = Math.max(lo, x0 + Math.min(a, b)); hi = Math.min(hi, x0 + Math.max(a, b)); }
+      const xa = Math.max(0, Math.ceil(lo - 0.5)), xb = Math.min(w - 1, Math.floor(hi - 0.5));
+      for (let x = xa; x <= xb; x++) {
+        const p = y * w + x, i = p * 4; if (px[i + 3] === 0 || top[p] === ob) continue;
+        const qx = x + 0.5 - x0, t = qx * dx + py * dy, d = -qx * dy + py * dx, e = t < 0 ? -t : t > len ? t - len : 0;
+        const q = Math.sqrt(d * d + e * e) * iR; if (q >= 1) continue;
+        const s = amt * (1 - q * q), was = so[p] === ob ? sv[p] : 0; if (s <= was) continue;
+        const f = (1 - s) / (1 - was); so[p] = ob; sv[p] = s;
+        px[i] *= f; px[i + 1] *= f; px[i + 2] *= f;
+      }
+    }
+  }
+}
+
+// ---------- the wall: the soft side of hook and loop, as a tile ----------
+// Thousands of little nylon loops, all brushed roughly one way. The average colour is exactly the one asked for.
+function loops(size, hex, { density = 1, seed = 1, len = 11, contrast = 1, lay = 0.6 } = {}) {
+  const N = size, px = new Uint8ClampedArray(N * N * 4), c = rgb(hex).map(lin), buf = new Float32Array(N * N).fill(0.6), T = Math.PI * 2;
+  let sd = seed * 7919; const rnd = () => hash(sd++), total = Math.round((N * N / 13) * density);
+  for (let k = 0; k < total; k++) {
+    const z = k / total, turn = (rnd() < 0.5 ? -1 : 1) * (0.2 + rnd() * 0.34), n = Math.round(len * (0.6 + rnd() * 0.8)), lift = 0.74 + 0.3 * z + (rnd() - 0.5) * 0.3;
+    let x = rnd() * N, y = rnd() * N, a = lay + (rnd() - 0.5) * 3.4 - turn * n * 0.5;
+    for (let s = 0; s < n; s++) {
+      const u = s / (n - 1), up = Math.sin(u * Math.PI); a += turn; x += Math.cos(a) * 0.9; y += Math.sin(a) * 0.9;
+      const lit = lift * (0.8 + 0.26 * up) * (0.92 + 0.2 * Math.max(0, 0.35 - Math.sin(a) * 0.7 - Math.cos(a) * 0.4)), xi = Math.floor(x), yi = Math.floor(y), fx = x - xi, fy = y - yi;
+      for (let j = 0; j < 2; j++) for (let i = 0; i < 2; i++) { const q = (((yi + j) % N + N) % N) * N + (((xi + i) % N + N) % N), v = Math.min(1, (i ? fx : 1 - fx) * (j ? fy : 1 - fy) * 1.7); buf[q] = buf[q] * (1 - v) + lit * v; }
+      const q = (((yi + 2) % N + N) % N) * N + (((xi + 1) % N + N) % N); buf[q] *= 0.93;
+    }
+  }
+  let m = 0; for (let i = 0; i < N * N; i++) m += buf[i]; m /= N * N;
+  for (let i = 0; i < N * N; i++) { const s = 1 + (buf[i] / m - 1) * contrast, hot = Math.max(0, s - 1.12) * 0.22; for (let k = 0; k < 3; k++) px[i * 4 + k] = LUT[Math.min(4096, Math.max(0, (c[k] * s + hot) * 4096)) | 0]; px[i * 4 + 3] = 255; }
+  return px;
+}
+
+return { rgb, LIGHT, Cloth, loops };
+})();
+__m['designs.js'] = (() => {
+// The patches on the wall. Each one is drawn in millimetres, the way a digitizer would lay it out.
+const { line, words } = __m['font.js'];
+const { Thread, satin, fill, merrow, poly, text, arcText, ring, stroke, curve, resample } = __m['digitize.js'];
+const INK = { cream: '#fff0d2', black: '#17161a', red: '#ff3b1c', blue: '#1c46f2', gold: '#ffb400', green: '#04714a', pink: '#ff74b1', sky: '#8ed2f5', white: '#ffffff' };
+const A = Math.PI;
+const base = (w, h, out, colors) => ({ w, h, out, colors, th: new Thread() });
+const centre = (laid, w) => (w - laid.width) / 2;
+const inset = (out, k, w, h) => { const cx = w / 2, cy = h / 2; return out.map(([x, y]) => [cx + (x - cx) * (1 - (2 * k) / w), cy + (y - cy) * (1 - (2 * k) / h)]); };
+
+const shapes = {
+  arch(w, h, r = 9) { const o = [], R = w / 2; for (let i = 0; i <= 40; i++) { const a = A + (i / 40) * A; o.push([R + R * Math.cos(a), R + R * Math.sin(a)]); } for (let i = 0; i <= 10; i++) { const a = (i / 10) * (A / 2); o.push([w - r + r * Math.cos(a), h - r + r * Math.sin(a)]); } for (let i = 0; i <= 10; i++) { const a = A / 2 + (i / 10) * (A / 2); o.push([r + r * Math.cos(a), h - r + r * Math.sin(a)]); } return o; },
+  shield(w, h) { return poly.soft([[0, 0], [w / 2, h * 0.045], [w, 0], [w, h * 0.55], [w * 0.8, h * 0.82], [w / 2, h], [w * 0.2, h * 0.82], [0, h * 0.55]], 9, 8); },
+  hex(w, h) { return poly.soft([[w * 0.25, 0], [w * 0.75, 0], [w, h / 2], [w * 0.75, h], [w * 0.25, h], [0, h / 2]], 9, 8); },
+  bubble(w, h) { return poly.soft([[0, 0], [w, 0], [w, h * 0.76], [w * 0.46, h * 0.76], [w * 0.24, h], [w * 0.24, h * 0.76], [0, h * 0.76]], 7.5, 8); },
+  kite(w, h) { return poly.soft([[w / 2, 0], [w, h / 2], [w / 2, h], [0, h / 2]], 11, 10); },
+};
+
+// how wide the cloth is between two heights, a little in from the rim
+function room(out, y0, y1, rim) {
+  let L = -1e9, R = 1e9;
+  for (let k = 0; k <= 8; k++) { const y = y0 + ((y1 - y0) * k) / 8, xs = []; for (let i = 0; i < out.length; i++) { const a = out[i], b = out[(i + 1) % out.length]; if ((a[1] <= y) !== (b[1] <= y)) xs.push(a[0] + ((y - a[1]) / (b[1] - a[1])) * (b[0] - a[0])); } if (xs.length > 1) { L = Math.max(L, Math.min(...xs) + rim); R = Math.min(R, Math.max(...xs) - rim); } }
+  return [L, R];
+}
+const WORD_COLORS = [[INK.red, INK.cream, INK.black], [INK.blue, INK.gold, INK.cream], [INK.cream, INK.red, INK.black], [INK.pink, INK.black, INK.black], [INK.black, INK.pink, INK.red], [INK.sky, INK.red, INK.black], [INK.gold, INK.black, INK.red], [INK.black, INK.cream, INK.gold], [INK.pink, INK.red, INK.cream], [INK.blue, INK.pink, INK.red]];
+const WORD_SHAPES = ['round', 'slab', 'shield', 'hex', 'arch', 'slab'];
+const caption = (t, d, str, boxW, h, y, c, k) => { const l = words(str, boxW, h, k); text(t, l.cols, centre(l, d.w), y, c, { bulge: 0.24, gap: 0.3 }); };
+// evenly cut pieces of a line
+function dashes(t, pts, on, off, w, c) { const P = resample(pts, 0.25, false), a = Math.round(on / 0.25), b = Math.round(off / 0.25); for (let i = 0; i + a * 0.6 < P.length; i += a + b) stroke(t, P.slice(i, i + a + 1), w, c, { bulge: 0.3 }); }
+
+const designs = {
+  // Keys: five fingers
+  fingers() {
+    const w = 62, h = 76, d = base(w, h, shapes.arch(w, h), [INK.red, INK.cream, INK.black]), t = d.th;
+    fill(t, [inset(d.out, 1, w, h)], 0, { angle: 0.35 });
+    const H = [27, 38, 43, 37, 24], kw = 8.1, gap = 1.5, x0 = (w - (5 * kw + 4 * gap)) / 2, y1 = 53.8;
+    H.forEach((k, i) => { const x = x0 + i * (kw + gap), y = y1 - k, R = kw / 2, col = []; for (let q = 0; q <= 8; q++) { const a = (q / 8) * (A / 2) * 0.92 + 0.12, hw = R * Math.sin(a); col.push([x + R - hw, y + R - R * Math.cos(a), x + R + hw, y + R - R * Math.cos(a)]); } col.push([x, y1, x + kw, y1]); satin(t, col, 1); });
+    caption(t, d, 'FIVE FINGERS', 47, 9.4, 57.4, 2);
+    merrow(t, d.out, 2); return d;
+  },
+  // icon-pop: two colours
+  two() {
+    const w = 70, h = 70, d = base(w, h, poly.ellipse(35, 35, 35), [INK.blue, INK.pink, INK.cream, INK.black]), t = d.th;
+    const half = (s) => { const o = []; for (let i = 0; i <= 50; i++) { const a = -A / 2 + s * (i / 50) * A; o.push([35 + 34 * Math.cos(a), 35 + 34 * Math.sin(a)]); } return o; };
+    fill(t, [half(-1)], 0, { angle: 0 }); fill(t, [half(1)], 1, { angle: A / 2 });
+    const l = line('2', { w: 27, h: 42, v: 10.5, t: 9.6 }); text(t, l.cols, 35 - 13.5, 14, 2, { bulge: 0.16 });
+    merrow(t, d.out, 3); return d;
+  },
+  // tapmap: list my maps
+  map() {
+    const w = 76, h = 67, d = base(w, h, shapes.hex(w, h), [INK.sky, INK.black, INK.red, INK.cream]), t = d.th;
+    fill(t, [inset(d.out, 1, w, h)], 0, { angle: 0.8 });
+    const P = curve([19, 50], [31, 63], [31, 26], [45, 41]).concat(curve([45, 41], [51, 47], [57, 43], [56, 34.5]).slice(1));
+    dashes(t, P, 5, 2.7, 2.7, 1);
+    stroke(t, [[11, 38.5], [18.6, 46.1]], 3, 1, { bulge: 0.3 }); stroke(t, [[18.6, 38.5], [11, 46.1]], 3, 1, { bulge: 0.3 });
+    const cx = 56, cy = 18.5, R = 8;
+    satin(t, [[cx - R * 0.95, cy + 2.6, cx + R * 0.95, cy + 2.6], [cx - 5.2, cy + 8, cx + 5.2, cy + 8], [cx - 0.5, cy + 15, cx + 0.5, cy + 15]], 2, { bulge: 0.2 });
+    ring(t, cx, cy, 2.9, R, 2, { a0: A * 0.87, a1: A * 2.13, opt: { bulge: 0.2 } }); ring(t, cx, cy, 0.1, 3.2, 3, { opt: { bulge: 0.2 } });
+    const l = words('MY MAPS', 28.5, 9.6, { max: 0.24 }); text(t, l.cols, 17, 12.5, 1, { bulge: 0.22, gap: 0.3 });
+    merrow(t, d.out, 1); return d;
+  },
+  // hold-the-spin: spin something new
+  spin() {
+    const w = 72, h = 72, c = 36, d = base(w, h, poly.ellipse(c, c, 36), [INK.black, INK.cream, INK.red]), t = d.th, R = 22.5;
+    fill(t, [poly.ellipse(c, c, 35)], 0, { angle: 0.2 });
+    for (const k of [1, 0.74, 0.4]) { const e = poly.ellipse(c, c, R * k, R, 80); e.push(e[0]); stroke(t, e, 1.2, 1, { bulge: 0.4 }); }
+    stroke(t, [[c, c - R], [c, c + R]], 1.2, 1, { bulge: 0.4 });
+    for (const y of [-0.62, -0.2, 0.24, 0.66]) { const q = Math.sqrt(1 - y * y) * R, e = poly.ellipse(c, c + y * R, q, q * 0.2, 70); e.push(e[0]); stroke(t, e, 1.2, 1, { bulge: 0.4 }); }
+    // two arrows, two opinions
+    for (const s of [0, A]) { const r0 = 27.2, a0 = -A * 0.86 + s, a1 = -A * 0.2 + s, pts = []; for (let i = 0; i <= 30; i++) { const a = a0 + ((a1 - a0) * i) / 30; pts.push([c + r0 * Math.cos(a), c + r0 * Math.sin(a)]); } stroke(t, pts, 2.1, 2, { bulge: 0.3 }); const e = pts[30], n = [Math.cos(a1), Math.sin(a1)], f = [-n[1], n[0]]; satin(t, [[e[0] + n[0] * 3.1, e[1] + n[1] * 3.1, e[0] - n[0] * 3.1, e[1] - n[1] * 3.1], [e[0] + f[0] * 5.4 + n[0] * 0.2, e[1] + f[1] * 5.4 + n[1] * 0.2, e[0] + f[0] * 5.4 - n[0] * 0.2, e[1] + f[1] * 5.4 - n[1] * 0.2]], 2, { bulge: 0.3 }); }
+    merrow(t, d.out, 2); return d;
+  },
+  // sidemic: say it from a pipe
+  say() {
+    const w = 78, h = 62, d = base(w, h, shapes.bubble(w, h), [INK.cream, INK.red, INK.black]), t = d.th;
+    fill(t, [inset(d.out, 1, w, h)], 0, { angle: 0 });
+    const l = words('SAY IT', 60, 27, { max: 0.25, open: 0.44, gap: 0.42 }); text(t, l.cols, centre(l, w), 10, 1, { bulge: 0.18 });
+    merrow(t, d.out, 2); return d;
+  },
+  // TerraPlayer: play flac
+  flac() {
+    const w = 78, h = 78, c = 39, d = base(w, h, poly.ellipse(c, c, 39), [INK.black, INK.pink, INK.black, INK.cream]), t = d.th;
+    fill(t, [poly.ellipse(c, c, 38)], 0, { angle: 0 });
+    ring(t, c, c, 30.2, 36, 0, { opt: { bulge: 0.12 } }); ring(t, c, c, 24.4, 29.9, 0, { a0: 0.7, a1: 0.7 + A * 2, opt: { bulge: 0.12 } }); ring(t, c, c, 19.4, 24.1, 0, { a0: 2, a1: 2 + A * 2, opt: { bulge: 0.12 } });
+    fill(t, [poly.ellipse(c, c, 19.2)], 1, { angle: 0.6 });
+    arcText(t, line('PLAY FLAC', { w: 4.5, h: 6.4, v: 1.35, t: 1.25, gap: 1 }), 6.4, c, c, 9.9, 2, { opt: { bulge: 0.24, gap: 0.3 } });
+    ring(t, c, c, 0.1, 2.9, 3); stroke(t, curve([c - 11, c + 8.6], [c - 5, c + 15.4], [c + 5, c + 15.4], [c + 11, c + 8.6]), 1.7, 2);
+    merrow(t, d.out, 0); return d;
+  },
+  // resume-pipeline: one electrician
+  bolt() {
+    const w = 56, h = 78, d = base(w, h, poly.rrect(0, 0, w, h, 11), [INK.blue, INK.gold, INK.cream]), t = d.th;
+    fill(t, [inset(d.out, 1, w, h)], 0, { angle: 0.25 });
+    satin(t, [[33.5, 8, 40, 8], [12, 35.5, 30.5, 28]], 1, { bulge: 0.12 }); satin(t, [[24.5, 32.5, 44.5, 28.6], [20, 60, 20.8, 59.6]], 1, { bulge: 0.12 });
+    caption(t, d, 'SPARKY', 41, 9.4, 62, 2, { max: 0.25, open: 0.34 });
+    merrow(t, d.out, 2); return d;
+  },
+  // Keys: save the loop as .mid
+  loop() {
+    const w = 80, h = 50, d = base(w, h, poly.rrect(0, 0, w, h, 15), [INK.pink, INK.black, INK.cream]), t = d.th;
+    fill(t, [inset(d.out, 1, w, h)], 0, { angle: 0 });
+    const cx = 19.5, cy = 25.5; ring(t, cx, cy, 5, 11, 1, { a0: -0.35, a1: 4.55, opt: { bulge: 0.18 } }); satin(t, [[cx - 0.6, cy - 14.6, cx - 0.6, cy - 1.6], [cx + 7.8, cy - 8.2, cx + 7.8, cy - 8]], 1, { bulge: 0.2 });
+    const a = words('SAVE', 36, 15.4, { max: 0.24, open: 0.36 }), b = words('THE LOOP', 36, 12.6, { max: 0.24, open: 0.34 }); text(t, a.cols, 35.5, 8.6, 1, { bulge: 0.2 }); text(t, b.cols, 35.5, 27.6, 1, { bulge: 0.22 });
+    merrow(t, d.out, 1); return d;
+  },
+  // tapmap: run the tests on every push
+  tick() {
+    const w = 66, h = 75, d = base(w, h, shapes.shield(w, h), [INK.green, INK.pink, INK.cream]), t = d.th;
+    fill(t, [inset(d.out, 1, w, h)], 0, { angle: -0.5 });
+    satin(t, [[12, 37.5, 18.6, 29.6], [28.6, 55, 30, 41.4]], 1, { bulge: 0.16 }); satin(t, [[28.8, 55, 24, 47.2], [57, 25.6, 49.6, 18.2]], 1, { bulge: 0.16 });
+    caption(t, d, 'EVERY PUSH', 45, 8, 7.8, 2);
+    merrow(t, d.out, 2); return d;
+  },
+  // any job at all: its words fill the cloth from edge to edge
+  word({ words: say = '', seed = 0 }) {
+    const list = say.toUpperCase().replace(/[^A-Z0-9.,:!'\-+/#%? ]/g, '').split(/\s+/).filter(Boolean).flatMap(cut), rows = [];
+    for (const v of list) { const l = rows[rows.length - 1]; if (l && l.length + v.length < 5 && rows.length > 0) rows[rows.length - 1] = l + ' ' + v; else rows.push(v); }
+    while (rows.length > 3) { let k = 0; for (let i = 1; i + 1 < rows.length; i++) if (rows[i].length + rows[i + 1].length < rows[k].length + rows[k + 1].length) k = i; rows.splice(k, 2, rows[k] + ' ' + rows[k + 1]); }
+    const n = Math.max(1, rows.length), long = Math.max(3, ...rows.map((r) => r.length)), kind = WORD_SHAPES[seed % WORD_SHAPES.length], colors = WORD_COLORS[(seed * 7 + 3) % WORD_COLORS.length];
+    let w, h, out, top, bot;
+    if (kind === 'round') { w = h = 84; out = poly.ellipse(42, 42, 42); top = n === 1 ? 26 : n === 2 ? 17 : 13; bot = top; }
+    else if (kind === 'shield') { w = 80; h = 90; out = shapes.shield(w, h); top = 11; bot = n === 1 ? 44 : n === 2 ? 33 : 24; }
+    else if (kind === 'hex') { w = 94; h = 82; out = shapes.hex(w, h); top = n === 1 ? 25 : 14; bot = top; }
+    else if (kind === 'arch') { w = 76; h = 88; out = shapes.arch(w, h, 11); top = n === 1 ? 34 : 19; bot = n === 1 ? 24 : 10; }
+    else { w = clampN(long * 11 + 24, 74, 108); h = [44, 60, 78][n - 1]; out = poly.rrect(0, 0, w, h, 13); top = bot = 9.5; }
+    const d = base(w, h, out, colors), t = d.th, gap = n === 3 ? 3.4 : 4.2, lh = (h - top - bot - gap * (n - 1)) / n;
+    fill(t, [inset(out, 1, w, h)], 0, { angle: [0.3, 0, -0.5, 0.8][seed % 4] }); d.from = t.n; d.chalk = [];
+    rows.forEach((r, i) => { const y = top + i * (lh + gap), [L, R] = room(out, y, y + lh, kind === 'slab' ? 8.5 : 6.8), l = words(r, R - L, lh, { max: 0.27, open: 0.4, gap: 0.42 }); const x = (L + R) / 2 - l.width / 2; text(t, l.cols, x, y, 1, { bulge: 0.19, foam: 1.5 }); for (const c of l.cols) for (let k = 1; k < c.length; k++) { const a = c[k - 1], b = c[k]; d.chalk.push([[a[0] + x, a[1] + y], [b[0] + x, b[1] + y], [b[2] + x, b[3] + y], [a[2] + x, a[3] + y]]); } });
+    d.edge = t.n; merrow(t, out, 2); d.rows = rows; return d;
+  },
+};
+const clampN = (v, a, b) => Math.max(a, Math.min(b, v));
+// a very long word goes over two or three lines, the way a sign painter would do it
+function cut(w) { if (w.length < 12) return [w]; const n = w.length < 19 ? 2 : 3, k = Math.ceil(w.length / n), o = []; for (let i = 0; i < w.length; i += k) o.push(w.slice(i, i + k) + (i + k < w.length ? '-' : '')); return o; }
+
+return { INK, shapes, WORD_COLORS, WORD_SHAPES, designs };
+})();
+__m['poster.js'] = (() => {
+// The big one: a patch wider than the screen it is stuck on, and the hook side you see when it lifts.
+const { fit, line, words } = __m['font.js'];
+const { Thread, fill, merrow, poly, text, hash, resample, stroke } = __m['digitize.js'];
+// w, h: the screen in millimetres. The patch runs off the top and the left; its bottom right corner is on screen.
+function poster(w, h, lines, small, colors, k = {}) {
+  const o = Object.assign({ edge: 6.5, r: 17, v: 15, t: 11, padX: 9, padT: 10, gap: 6, cap: 6.4, capGap: 8, capW: 0.5, off: 40, border: 4.6, let: 3.6 }, k);
+  const X1 = w - o.edge, Y1 = h - o.edge, out = poly.rrect(-o.off, -o.off, X1 + o.off, Y1 + o.off, o.r), th = new Thread(1 << 16);
+  fill(th, [poly.rrect(-o.off, -o.off, X1 + o.off - 1, Y1 + o.off - 1, o.r - 1)], 0, { angle: 0.32 });
+  const box = X1 - 2 * o.padX, base = small && !o.top ? o.cap + o.capGap + o.border + 4.2 : o.border + (o.top ? 5 : 8), y = o.padT + (small && o.top ? o.cap + o.capGap * 0.7 : 0), lh = (Y1 - y - base - o.gap * (lines.length - 1)) / lines.length;
+  lines.forEach((s, i) => { const l = fit(s, box, lh, o.v, o.t, o.let); text(th, l.cols, o.padX, y + i * (lh + o.gap), 1, { bulge: 0.2, foam: 2.6 }); });
+  if (small) { const l = words(small, box * o.capW, o.cap, { max: 0.215, open: 0.32, gap: 0.8 }); text(th, l.cols, o.padX, o.top ? o.padT : Y1 - o.border - 4.2 - o.cap, 1, { bulge: 0.24, gap: 0.3 }); }
+  merrow(th, out, 2, { w: o.border });
+  return { w, h, out, colors, th };
+}
+
+// The other side: rows of little nylon hooks, turned alternately, and the same rolled edge.
+function hookSide(d, { border = 3.1, tape = 3, hook = 4, dx = 1.75, dy = 1.35, clip = null } = {}) {
+  const th = new Thread(1 << 14); th.obj++;
+  let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9; for (const p of d.out) { x0 = Math.min(x0, p[0]); y0 = Math.min(y0, p[1]); x1 = Math.max(x1, p[0]); y1 = Math.max(y1, p[1]); }
+  if (clip) { x0 = Math.max(x0, clip[0]); y0 = Math.max(y0, clip[1]); x1 = Math.min(x1, clip[2]); y1 = Math.min(y1, clip[3]); }
+  const P = d.out, inside = (x, y) => { let c = false; for (let i = 0, j = P.length - 1; i < P.length; j = i++) { const a = P[i], b = P[j]; if ((a[1] > y) !== (b[1] > y) && x < ((b[0] - a[0]) * (y - a[1])) / (b[1] - a[1]) + a[0]) c = !c; } return c; };
+  let n = 0;
+  for (let y = Math.ceil(y0 / dy) * dy, r = Math.round(y / dy); y < y1; y += dy, r++) for (let x = Math.ceil(x0 / dx) * dx + (r & 1 ? dx / 2 : 0); x < x1; x += dx) {
+    if (!inside(x, y)) continue; const e = (hash(n * 3 + 1) - 0.5) * 0.24, s = r & 1 ? 1 : -1, l = 0.86 + hash(n * 3 + 2) * 0.2; n++; th.obj++;
+    th.add(x - s * l * 0.5, y + 0.2 + e, x + s * l * 0.5, y - 0.2 + e, hook, 0.6, 0.55, 3);
+  }
+  merrow(th, d.out, 2, { w: border });
+  return { ...d, th, tape };
+}
+
+// the outside edges of several strokes taken as one shape: fill a fine grid, then walk round it
+function around(polys, g = 0.5) {
+  const inside = (P, x, y) => { let c = false; for (let i = 0, j = P.length - 1; i < P.length; j = i++) { const a = P[i], b = P[j]; if ((a[1] > y) !== (b[1] > y) && x < ((b[0] - a[0]) * (y - a[1])) / (b[1] - a[1]) + a[0]) c = !c; } return c; };
+  let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9; for (const P of polys) for (const [x, y] of P) { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+  x0 -= g; y0 -= g; const W = Math.ceil((x1 - x0) / g) + 2, H = Math.ceil((y1 - y0) / g) + 2, on = (i, j) => i >= 0 && j >= 0 && i < W && j < H && cell[j * W + i], cell = new Uint8Array(W * H), next = new Map(), loops = [];
+  for (let j = 0; j < H; j++) for (let i = 0; i < W; i++) { const x = x0 + (i + 0.5) * g, y = y0 + (j + 0.5) * g; if (polys.some((P) => inside(P, x, y))) cell[j * W + i] = 1; }
+  const go = (a, b, c, d) => { const k = a + ',' + b; (next.get(k) || next.set(k, []).get(k)).push([c, d]); };
+  for (let j = 0; j < H; j++) for (let i = 0; i < W; i++) if (on(i, j)) { if (!on(i, j - 1)) go(i, j, i + 1, j); if (!on(i + 1, j)) go(i + 1, j, i + 1, j + 1); if (!on(i, j + 1)) go(i + 1, j + 1, i, j + 1); if (!on(i - 1, j)) go(i, j + 1, i, j); }
+  for (const [k, l] of next) while (l.length) { const o = [k.split(',').map(Number)]; let p = l.pop(); while (p[0] !== o[0][0] || p[1] !== o[0][1]) { o.push(p); const q = next.get(p[0] + ',' + p[1]); p = q.pop(); } let v = o.map(([a, b]) => [x0 + a * g, y0 + b * g]); for (let n = 0; n < 3; n++) v = v.map((p, i) => { const a = v[(i + v.length - 1) % v.length], b = v[(i + 1) % v.length]; return [(a[0] + p[0] * 2 + b[0]) / 4, (a[1] + p[1] * 2 + b[1]) / 4]; }); loops.push([...v, v[0]]); }
+  return loops;
+}
+// where a patch will go: its edge and its number, tacked out on the bare wall
+function spot(n, hex) {
+  const w = 92, th = new Thread(1 << 12);
+  const tack = (pts, on, off, wd) => { const P = resample(pts, 0.25, false), k = Math.max(1, Math.round((P.length * 0.25) / (on + off))), step = P.length / k, a = Math.round((step * on) / (on + off)); for (let q = 0; q < k; q++) { const i = Math.round(q * step), d = P.slice(i, i + a + 1); if (d.length > 2) stroke(th, d, wd, 0, { bulge: 0.42 }); } };
+  const e = poly.ellipse(w / 2, w / 2, w / 2 - 2, w / 2 - 2, 160); e.push(e[0]); tack(e, 5.2, 3.1, 1.7);
+  const s = String(n), l = line(s, { w: s.length > 2 ? 19 : 27, h: 48, v: s.length > 2 ? 7.4 : 10.4, t: 9.4, gap: 4.6 }), x = (w - l.width) / 2, y = (w - 48) / 2;
+  for (const o of around(l.cols.map((c) => [...c.map((q) => [q[0] + x, q[1] + y]), ...c.slice().reverse().map((q) => [q[2] + x, q[3] + y])]))) tack(o, 3.5, 2, 1.4);
+  return { w, h: w, out: [], colors: [hex], th };
+}
+
+// a zigzag seam, as long as you like
+function seam(w, hex, { step = 2.6, h = 5.2 } = {}) {
+  const th = new Thread(1 << 12); let up = false; for (let x = -step; x < w + step; x += step) { th.obj++; th.add(x, up ? 1 : 1 + h, x + step * 0.96, up ? 1 + h : 1, 0, 0.4, 0.5, 3); up = !up; }
+  return { w, h: h + 2, out: [], colors: [hex], th };
+}
+// the satin ribbon a care label is printed on
+function ribbon(N, hex) {
+  const px = new Uint8ClampedArray(N * N * 4), c = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+  for (let y = 0; y < N; y++) { const row = 0.975 + hash(y * 77 + 5) * 0.03; for (let x = 0; x < N; x++) { const tie = (x + y * 5) % 8 === 0 ? 0.935 : 1, v = row * tie * (0.985 + hash(x * 4099 + y * 131) * 0.02) * (y & 1 ? 1 : 0.978), i = (y * N + x) * 4; for (let k = 0; k < 3; k++) px[i + k] = c[k] * v; px[i + 3] = 255; } }
+  return px;
+}
+
+return { poster, hookSide, spot, seam, ribbon };
+})();
+__m['work.js'] = (() => {
+// One paint job in, one rectangle of pixels out. Runs in a worker, on the page, or in Node.
+const { Cloth, loops, rgb } = __m['render.js'];
+const { designs } = __m['designs.js'];
+const { poster, hookSide, seam, ribbon, spot } = __m['poster.js'];
+function design(j) { return j.kind === 'poster' ? poster(j.w, j.h, j.lines, j.small, j.colors, j.k) : designs[j.name](j); }
+
+function work(j) {
+  if (j.kind === 'loops') return { w: j.size, h: j.size, px: loops(j.size, j.hex, j.opt) };
+  if (j.kind === 'ribbon') return { w: j.size, h: j.size, px: ribbon(j.size, j.hex) };
+  if (j.kind === 'seam') { const d = seam(j.w, j.hex), c = new Cloth(Math.ceil(j.w * j.ppm), Math.ceil(d.h * j.ppm), j.ppm, d.colors); c.sew(d.th, 0, d.th.n, { width: 0.9 }); return { w: c.w, h: c.h, px: c.px }; }
+  if (j.kind === 'spot') { const d = spot(j.n, j.hex), c = new Cloth(Math.ceil(d.w * j.ppm), Math.ceil(d.h * j.ppm), j.ppm, d.colors); c.sew(d.th); return { w: c.w, h: c.h, px: c.px }; }
+  const pad = j.kind === 'poster' ? 0 : 1, p = j.ppm; let d = design(j);
+  const W = Math.ceil((d.w + 2 * pad) * p), H = Math.ceil((d.h + 2 * pad) * p), y0 = j.y0 || 0, y1 = Math.min(H, j.y1 || H);
+  const back = j.side === 'back'; if (back) { const [t, k] = j.hooks; d = hookSide({ ...d, colors: [...d.colors.slice(0, 3), t, k] }, { border: j.border, clip: j.kind === 'poster' ? [0, 0, d.w, d.h] : null }); d.colors.length = 5; }
+  const c = new Cloth(W, y1 - y0, p, d.colors.map((v) => v || '#000000')); c.ox = pad; c.oy = pad - y0 / p; c.y0 = y0;
+  c.twill(d.out, back ? d.colors[3] : d.colors[0]); c.sew(d.th);
+  return { w: W, h: y1 - y0, y0, H, px: c.px };
+}
+
+return { Cloth, design, work };
+})();
+globalThis.Patch = { ...__m['work.js'], ...__m['designs.js'] };
+})();</script>
+<script>globalThis.DATA = {"config":{"name":"Good First Agent","owner":"TerraByte-Dev","board":"TerraByte-Dev/good-first-agent","discord":"https://discord.gg/qkNdFkPqSH","work":"https://terrabytesolutions.com","hold_hours":48,"take_your_own":false},"jobs":[{"n":1,"patch":"fingers","repo":"keys","lang":"Python","title":"Teach it five-finger patterns","why":"Keys drills scales, arpeggios and sight reading. It has nothing for a hand that stays put over five notes. Add that drill, in every key.","touch":["one new file in backend/exercises/","tools/exercise_check.py"],"done":"python tools/exercise_check.py ends with ALL CHECKS PASSED. You don't need a piano.","leave":"Reading, scales and arpeggios."},{"n":2,"patch":"two","repo":"icon-pop","lang":"JavaScript","title":"Let an icon wear two colors","why":"--palette takes one hex today. Make --palette \"#1c46f2,#ff74b1\" work in every look.","touch":["pop.mjs","web/looks.js","AGENT.md","tests/pop.test.mjs"],"done":"node --test passes, with a new test for two colors.","leave":"The nine palettes that ship with it. No new packages."},{"n":3,"patch":"map","repo":"tapmap","lang":"Python","title":"Tell me which maps I have","why":"Tapmap can draw a map of a phone app and drive the phone with it. It can't tell you what you've already mapped. Add tapmap list.","touch":["tapmap/cli.py","tests/test_tapmap.py","README.md"],"done":"python -m pytest passes. It's 20 tests today, plus yours.","leave":"The three commands it has now."},{"n":4,"patch":"spin","repo":"hold-the-spin","lang":"Python and JavaScript","title":"Give it something new to spin","why":"It turns one way forever and your eyes swear it flips. There's a cat and a car. Draw a third one.","touch":["models.py","shapes.py","export_web.py","one new .js file","one new folder"],"done":"python export_web.py builds it, and it still looks like it turns both ways.","leave":"The cat and the car."},{"n":5,"patch":"flac","repo":"terraplayer","lang":"TypeScript","title":"Play FLAC","why":"It plays .mp3 and .m4a. Drop a .flac on it and it says no. Make it scan, tag and play them.","touch":["electron/ipc/library.ts","src/lib/ipc.ts","src/lib/library-core.ts","tag_writer.py","their tests"],"done":"npm test passes. It's 322 tests today, plus yours.","leave":"Everything about how .mp3 and .m4a work."},{"n":6,"patch":"say","repo":"sidemic","lang":"C#, Windows","title":"Let it listen to a pipe","why":"say.exe talks into your mic for you, but only from its arguments. Make echo \"brb\" | say.exe work too.","touch":["cli/Say.cs","tests/Checks.cs","README.md"],"done":"build.ps1 passes its checks and the piped line comes out of the mic.","leave":"One line, 240 characters. That limit is on purpose."},{"n":7,"patch":"loop","repo":"keys","lang":"Python","title":"Save a loop as MIDI","why":"The loop station already knows every note you played, to the millisecond. It just can't write them to a .mid file.","touch":["one new file in backend/","backend/server.py","one new check in tools/"],"done":"A saved loop opens in any other music program with the same notes in the same places.","leave":"How it records and how it plays back."},{"n":8,"patch":"bolt","repo":"resume-pipeline","lang":"No code","title":"Write the electrician","why":"It turns your work history into a resume that can't make things up. The examples are an engineer and a restaurant manager. Add an electrician called Garrett Brooks.","touch":["one new folder in examples/"],"done":"python -m unittest discover 04-Utilities/tests passes. It builds every example, yours too.","leave":"The two examples that are there."},{"n":9,"patch":"tick","repo":"tapmap","lang":"One YAML file","title":"Run the tests on every push","why":"There are 20 tests and nobody runs them but me. Make GitHub do it.","touch":[".github/workflows/tests.yml"],"done":"Your own pull request shows the green tick.","leave":"Read-only permissions. No secrets, no other jobs."}]};</script>
+<script>(() => {
+const __m = {};
+__m['peel.js'] = (() => {
+// Peeling a stiff patch off a wall, drawn in plain 2D canvas.
+// The sheet leaves the wall along a straight line, bends round a cylinder of radius R and comes back over itself.
+// Everything is measured along d, the direction it is being pulled: x' = 0 at the edge that lifts first.
+
+const TAU = Math.PI * 2, clamp = (v, a, b) => (v < a ? a : v > b ? b : v);
+
+// how far a set of outline points reaches along d
+function span(out, dx, dy) { let a = 1e9, b = -1e9; for (const [x, y] of out) { const v = x * dx + y * dy; if (v < a) a = v; if (v > b) b = v; } return [a, b]; }
+
+function drawPeel(g, P) {
+  // P: { front, back, blur, w, h, x, y, dpr, out, dx, dy, s, R, lean }
+  const { front, back, blur, w, h, x, y, dx, dy, s, R } = P, [x0] = span(P.out, dx, dy), a = Math.atan2(dy, dx), D = Math.hypot(w, h) * 1.2;
+  const top = Math.min(Math.PI, s / R), S = x0 + s; // S: the contact line; top: how far round the cylinder the lifted edge has got
+  const local = () => { g.translate(x, y); g.rotate(a); };          // x' axis is now along d, origin at the patch's own origin
+  const img = (im) => { g.rotate(-a); g.drawImage(im, 0, 0, w, h); };
+  const band = (p0, p1) => { g.beginPath(); g.rect(p0, -D, p1 - p0, D * 2); g.clip(); };
+
+  // shadow on the wall where the patch still sits
+  { const t = P.tmp || (P.tmp = document.createElement('canvas')), z = blur.width / (w + 2 * P.bp); if (t.width !== blur.width) { t.width = blur.width; t.height = blur.height; }
+    const q = t.getContext('2d'); q.setTransform(1, 0, 0, 1, 0, 0); q.globalCompositeOperation = 'copy'; q.drawImage(blur, 0, 0); q.globalCompositeOperation = 'destination-in';
+    q.setTransform(z, 0, 0, z, P.bp * z, P.bp * z); q.rotate(a); const f = q.createLinearGradient(S - R * 0.2, 0, S + R * 1.4, 0); f.addColorStop(0, 'rgba(0,0,0,0)'); f.addColorStop(1, '#000'); q.fillStyle = f; q.fillRect(-D * 2, -D * 2, D * 5, D * 4);
+    g.save(); g.globalAlpha = 0.5; g.drawImage(t, x + P.sx - P.bp, y + P.sy - P.bp, w + 2 * P.bp, h + 2 * P.bp); g.restore(); }
+  // shadow the lifted part throws on the wall behind the fold
+  if (s > 2) { g.save(); local(); const q = Math.min(R * 1.5, s); band(S - q * 1.15, S); const gr = g.createLinearGradient(S - q * 1.15, 0, S, 0); gr.addColorStop(0, 'rgba(60,20,0,0)'); gr.addColorStop(1, 'rgba(60,20,0,.42)'); g.globalAlpha = 1;
+    // only as wide as the patch is here, and its sides go soft the further out they get
+    const [e0, e1] = chord(P, a, S), far = S - q * 1.15; g.fillStyle = gr; g.globalAlpha = 0.19; for (let k = 0; k < 7; k++) { const n = q * (k * 0.17 - 0.12); g.beginPath(); g.moveTo(S, e0); g.lineTo(S, e1); g.lineTo(far, e1 - n); g.lineTo(far, e0 + n); g.closePath(); g.fill(); } g.restore(); }
+
+  // the part still stuck down
+  g.save(); local(); band(S, S + D * 3); img(front); g.restore();
+
+  // the front, bending up
+  const N = clamp(Math.round(R / 5), 6, 18), half = Math.min(top, Math.PI / 2);
+  for (let i = 0; i < N; i++) {
+    const t0 = (half * i) / N, t1 = (half * (i + 1)) / N, p0 = S - R * Math.sin(t1), p1 = S - R * Math.sin(t0), m0 = S - R * t1, m1 = S - R * t0;
+    if (p1 - p0 < 0.02) continue; g.save(); local(); band(p0 - 0.35, p1 + 0.35); g.translate(p0, 0); g.scale((p1 - p0) / (m1 - m0), 1); g.translate(-m0, 0); img(front);
+    shade(g, P.out, 0.5 * Math.sin((t0 + t1) / 2), 0); g.restore();
+  }
+  if (top > Math.PI / 2) {
+    const reach = s - Math.PI * R; // how much lies flat on top
+    // shadow of the lifted flap on the patch and wall under it
+    g.save(); local(); band(S - R, S + D * 2); g.globalAlpha = clamp(s / (R * 4), 0.18, 0.55); const o = R * 0.42; // light from the top left
+    g.rotate(-a); g.translate(o * 0.62, o * 0.8); g.rotate(a); const c = 2 * S - Math.PI * R; g.translate(c, 0); g.scale(-1, 1); g.rotate(-a); g.drawImage(blur, -P.bp, -P.bp, w + 2 * P.bp, h + 2 * P.bp); g.restore();
+    // the back, coming over the top of the roll
+    for (let i = 0; i < N; i++) {
+      const A = Math.PI / 2, t0 = A + ((top - A) * i) / N, t1 = A + ((top - A) * (i + 1)) / N, p0 = S - R * Math.sin(t0), p1 = S - R * Math.sin(t1), m0 = S - R * t0, m1 = S - R * t1;
+      if (p1 - p0 < 0.02) continue; g.save(); local(); band(p0 - 0.35, p1 + 0.35); g.translate(p0, 0); g.scale((p1 - p0) / (m1 - m0), 1); g.translate(-m0, 0); img(back);
+      const n = -Math.cos((t0 + t1) / 2); shade(g, P.out, 0.62 * (1 - n), 0.3 * Math.exp(-(((n - 0.62) / 0.2) ** 2))); g.restore();
+    }
+    if (reach > 0) { g.save(); local(); band(S - 0.35, S + D * 2); g.translate(2 * S - Math.PI * R, 0); g.scale(-1, 1); img(back); g.restore(); }
+  }
+}
+
+// lighten or darken this strip of the sheet and nothing under it
+function shade(g, out, dark, light) {
+  if (dark <= 0.01 && light <= 0.01) return;
+  g.globalCompositeOperation = 'source-atop'; g.beginPath(); out.forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y))); g.closePath();
+  if (dark > 0.01) { g.fillStyle = `rgba(20,4,10,${dark.toFixed(3)})`; g.fill(); }
+  if (light > 0.01) { g.fillStyle = `rgba(255,246,230,${light.toFixed(3)})`; g.fill(); }
+}
+
+// where the contact line enters and leaves the patch, in y'
+function chord(P, a, S) {
+  const c = Math.cos(a), n = Math.sin(a), out = P.out; let lo = 1e9, hi = -1e9;
+  for (let i = 0; i < out.length; i++) { const A = out[i], B = out[(i + 1) % out.length], u = A[0] * c + A[1] * n - S, v = B[0] * c + B[1] * n - S; if ((u <= 0) !== (v <= 0)) { const t = u / (u - v), X = A[0] + (B[0] - A[0]) * t, Y = A[1] + (B[1] - A[1]) * t, q = -X * n + Y * c; if (q < lo) lo = q; if (q > hi) hi = q; } }
+  return lo > hi ? [0, 0] : [lo, hi];
+}
+
+return { chord, clamp, TAU, span, drawPeel };
+})();
+__m['sound.js'] = (() => {
+// Every sound here is made on the spot. Hook and loop tearing is just thousands of tiny snaps,
+// so a rip is a cloud of clicks: more hooks letting go at once, more clicks.
+let ac = null, out = null, grain = null, muted = false;
+function wake() {
+  if (ac) { if (ac.state === 'suspended') ac.resume(); return ac; }
+  const C = globalThis.AudioContext || globalThis.webkitAudioContext; if (!C) return null;
+  try { ac = new C(); setup(ac, ac.destination); } catch { ac = null; } return ac;
+}
+function setup(c, dest) {
+  ac = c; out = c.createDynamicsCompressor(); out.threshold.value = -14; out.ratio.value = 5; out.attack.value = 0.002; out.release.value = 0.09; const v = c.createGain(); v.gain.value = 0.85; out.connect(v); v.connect(dest);
+  const n = Math.round(c.sampleRate * 1.5), b = c.createBuffer(1, n, c.sampleRate), d = b.getChannelData(0); for (let i = 0; i < n; i++) d[i] = Math.random() * 2 - 1; grain = b;
+}
+const pick = (a, b) => a + Math.random() * (b - a);
+function burst(t, dur, f, q, vol, type = 'bandpass') {
+  const s = ac.createBufferSource(), g = ac.createGain(), k = ac.createBiquadFilter(); s.buffer = grain; k.type = type; k.frequency.value = f; k.Q.value = q;
+  g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + 0.0008); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+  s.connect(k); k.connect(g); g.connect(out); s.start(t, Math.random() * 1.2, dur + 0.02);
+}
+// amount: how much let go just now, 0 to 1
+function crackle(amount, over = 0.05) {
+  if (!ac || muted || ac.state !== 'running') return; const t = ac.currentTime, n = Math.min(26, 3 + Math.round(amount * 34));
+  for (let i = 0; i < n; i++) burst(t + Math.random() * over, pick(0.003, 0.014), pick(900, 5200) * (0.8 + amount * 0.5), pick(0.8, 3.2), pick(0.1, 0.42) * (0.45 + amount));
+  burst(t, over + 0.05, pick(420, 760), 0.7, 0.1 * (0.4 + amount));
+}
+// it lets go completely
+function rip(dur = 0.42, big = 1) {
+  if (!ac || muted || ac.state !== 'running') return; const t = ac.currentTime, n = Math.round(dur * 330 * big);
+  for (let i = 0; i < n; i++) { const u = Math.pow(Math.random(), 0.85); burst(t + u * dur, pick(0.003, 0.016), pick(800, 4200) * (1 + u * 0.9), pick(0.7, 3), pick(0.12, 0.46) * (0.55 + 0.45 * Math.sin(u * Math.PI))); }
+  burst(t, dur + 0.12, 620, 0.5, 0.2 * big); burst(t + dur * 0.92, 0.09, 180, 0.8, 0.5 * big, 'lowpass');
+}
+function slap(big = 1) {
+  if (!ac || muted || ac.state !== 'running') return; const t = ac.currentTime; burst(t, 0.09, 210, 0.7, 0.95 * big, 'lowpass'); burst(t, 0.03, 1500, 0.6, 0.3 * big); for (let i = 0; i < 9; i++) burst(t + Math.random() * 0.05, 0.006, pick(1500, 4500), 1.6, 0.12);
+}
+// one needle stroke
+function stitch(power = 1) {
+  if (!ac || muted || ac.state !== 'running') return; const t = ac.currentTime; burst(t, 0.028, 150 + 40 * power, 1.1, 0.5, 'lowpass'); burst(t + 0.004, 0.012, 2300, 1.4, 0.16); burst(t + 0.017, 0.01, 3600, 2.2, 0.07);
+}
+function mute(v) { muted = v; }
+
+return { wake, setup, crackle, rip, slap, stitch, mute };
+})();
+__m['paint.js'] = (() => {
+// Sends paint jobs to a few workers. If the page isn't allowed to start one, paints here in small bites instead.
+const E = globalThis.Patch;
+let pool = null, tried = false; const wait = [], flight = new Map(); let id = 0;
+
+function start() {
+  tried = true;
+  try {
+    const src = document.getElementById('engine').textContent + ';onmessage=(e)=>{const r=Patch.work(e.data.j);postMessage({id:e.data.id,r},[r.px.buffer])}';
+    const url = URL.createObjectURL(new Blob([src], { type: 'text/javascript' })), n = Math.max(1, Math.min(4, (navigator.hardwareConcurrency || 2) - 1));
+    pool = Array.from({ length: n }, () => {
+      const w = new Worker(url); w.busy = false;
+      w.onmessage = (e) => { const f = flight.get(e.data.id); flight.delete(e.data.id); w.busy = false; f.ok(e.data.r); next(); };
+      w.onerror = () => { const lost = [...flight.values()].map((f) => f.item); flight.clear(); pool = null; wait.unshift(...lost); next(); };
+      return w;
+    });
+  } catch { pool = null; }
+}
+function next() {
+  if (pool) { for (const w of pool) { if (w.busy || !wait.length) continue; const it = wait.shift(), k = ++id; w.busy = true; flight.set(k, { ok: it.ok, item: it }); w.postMessage({ id: k, j: it.j }); } }
+  else if (wait.length && !next.t) next.t = setTimeout(() => { next.t = 0; const it = wait.shift(); it.ok(E.work(it.j)); next(); }, 0);
+}
+function paint(j, first) { if (!tried) start(); return new Promise((ok) => { const it = { j, ok }; first ? wait.unshift(it) : wait.push(it); next(); }); }
+const lanes = () => (pool ? pool.length : 1);
+
+// paint a whole patch onto a canvas, in bands when it is big; resolves when every band is down
+function onto(canvas, j, bands = 1, first = false) {
+  const pad = j.kind === 'poster' ? 0 : 1, d = j.kind === 'poster' ? j : E.design(j), W = Math.ceil((d.w + 2 * pad) * j.ppm), H = Math.ceil((d.h + 2 * pad) * j.ppm);
+  canvas.width = W; canvas.height = H; const g = canvas.getContext('2d'), list = [];
+  for (let i = 0; i < bands; i++) { const y0 = Math.floor((H * i) / bands), y1 = Math.floor((H * (i + 1)) / bands); list.push(paint({ ...j, y0, y1 }, first).then((r) => g.putImageData(new ImageData(new Uint8ClampedArray(r.px.buffer || r.px), r.w, r.h), 0, y0))); }
+  return Promise.all(list).then(() => canvas);
+}
+
+return { paint, lanes, onto };
+})();
+__m['sew.js'] = (() => {
+// The other half of the page: say a job in three words, hold it down, and the machine sews it.
+const E = globalThis.Patch, clamp = (v, a, b) => Math.max(a, Math.min(b, v)), $ = (s) => document.querySelector(s);
+
+function machine({ sound, clip, dpr, config, still }) {
+  const say = $('#say'), hoop = $('#hoop'), piece = $('#piece'), needle = $('#needle'), press = $('#press'), after = $('#after'), g = piece.getContext('2d');
+  let d, cloth, img, u, i = 0, seed = 0, down = false, speed = 0, done = false, raf = 0, t0 = 0, beat = 0, ready = false, shot = null, tipX = 0, tipY = 0, sx = 0, sy = 0, NH = 330, fade = null;
+
+  function blank() {
+    const words = say.value.trim() || 'your words'; d = E.design({ name: 'word', words, seed }); done = false; i = d.from; after.hidden = true; press.hidden = false; press.textContent = 'Hold it down to sew'; if (shot) { shot.remove(); shot = null; piece.style.visibility = needle.style.visibility = ''; }
+    const W = innerWidth, wide = matchMedia('(min-width: 1000px) and (min-aspect-ratio: 6/5)').matches; u = wide ? Math.min(9, (W * 0.44) / (d.w + 2), Math.max(420, innerHeight * 0.74) / (d.h + 2)) : Math.min(6.1, (W - 36) / (d.w + 2), Math.max(300, innerHeight * 0.6) / (d.h + 2)); fit(); const k = u * dpr, w = Math.ceil((d.w + 2) * k), h = Math.ceil((d.h + 2) * k);
+    cloth = new E.Cloth(w, h, k, d.colors); cloth.ox = cloth.oy = 1; cloth.twill(d.out, d.colors[0]); cloth.sew(d.th, 0, d.from);
+    piece.width = w; piece.height = h; piece.style.width = hoop.style.width = w / dpr + 'px'; piece.style.height = hoop.style.height = h / dpr + 'px';
+    // the words in chalk, for the needle to follow
+    img = new ImageData(cloth.px, w, h); g.putImageData(img, 0, 0); const q = document.createElement('canvas'); q.width = w; q.height = h; const c = q.getContext('2d'); c.fillStyle = '#fff'; c.beginPath(); for (const p of d.chalk) { p.forEach(([x, y], j) => (j ? c.lineTo((x + 1) * k, (y + 1) * k) : c.moveTo((x + 1) * k, (y + 1) * k))); c.closePath(); } c.fill('nonzero');
+    g.globalAlpha = 0.3; g.drawImage(q, 0, 0); g.globalAlpha = 1; cloth.px.set(g.getImageData(0, 0, w, h).data);
+    NH = wide ? Math.ceil(h / dpr + 500) : 330; fade = wide ? null : 40; drawNeedle(); place(d.from); sx = tipX; sy = tipY; ready = true;
+  }
+  // the words always run the whole width they have
+  function fit() { const c = fit.c || (fit.c = document.createElement('canvas').getContext('2d')), box = say.parentElement.clientWidth || 300; c.font = '100px Patch, Impact, sans-serif'; const w = c.measureText((say.value || say.placeholder).toUpperCase() || 'A').width / 100; say.style.fontSize = clamp((box * 0.985) / w, 34, Math.min(230, innerWidth * 0.3)).toFixed(1) + 'px'; }
+  // sew up to stitch n and repaint only what changed
+  function to(n) {
+    n = Math.min(d.th.n, n); if (n <= i) return; const a = d.th.a, k = u * dpr; let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+    for (let j = i; j < n; j++) for (let q = 0; q < 4; q += 2) { const x = (a[j * 9 + q] + 1) * k, y = (a[j * 9 + q + 1] + 1) * k; x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+    cloth.sew(d.th, i, n); const m = 3 * k; x0 = Math.max(0, Math.floor(x0 - m)); y0 = Math.max(0, Math.floor(y0 - m)); x1 = Math.min(piece.width, Math.ceil(x1 + m)); y1 = Math.min(piece.height, Math.ceil(y1 + m)); g.putImageData(img, 0, 0, x0, y0, x1 - x0, y1 - y0); i = n; place(n - 1);
+  }
+  function place(j) { const a = d.th.a, k = Math.min(j, d.th.n - 1) * 9; tipX = (a[k + 2] + 1) * u; tipY = (a[k + 3] + 1) * u; }
+  const NW = 92;
+  function drawNeedle() {
+    needle.width = NW * dpr; needle.height = NH * dpr; needle.style.width = NW + 'px'; needle.style.height = NH + 'px'; const n = needle.getContext('2d'); n.scale(dpr, dpr); const cx = NW / 2, steel = (x, w, a = 1) => { const s = n.createLinearGradient(x - w / 2, 0, x + w / 2, 0); s.addColorStop(0, '#6f757d'); s.addColorStop(0.22, '#eef2f5'); s.addColorStop(0.42, '#ffffff'); s.addColorStop(0.68, '#a4abb4'); s.addColorStop(1, '#4b5057'); return s; };
+    needle.bar = () => { n.clearRect(0, 0, NW, NH); const B = NH - 330;
+      const y = B + (needle.dip || 0); // the bar and the needle go up and down together
+      n.fillStyle = steel(cx, 15); n.fillRect(cx - 7.5, 0, 15, 178 + y); n.fillStyle = steel(cx, 25); n.beginPath(); n.roundRect ? n.roundRect(cx - 12.5, 160 + y, 25, 38, 4) : n.rect(cx - 12.5, 160 + y, 25, 38); n.fill(); n.fillStyle = '#5a6068'; n.beginPath(); n.arc(cx + 15, 180 + y, 6, 0, 7); n.fill(); n.fillStyle = '#c9ced4'; n.beginPath(); n.arc(cx + 14, 179 + y, 3.4, 0, 7); n.fill();
+      n.fillStyle = steel(cx, 6.4); n.beginPath(); n.moveTo(cx - 3.2, 198 + y); n.lineTo(cx + 3.2, 198 + y); n.lineTo(cx + 2.7, 286 + y); n.lineTo(cx, 308 + y); n.lineTo(cx - 2.7, 286 + y); n.closePath(); n.fill(); n.fillStyle = 'rgba(20,20,24,.75)'; n.beginPath(); n.ellipse(cx, 283 + y, 1.1, 4.4, 0, 0, 7); n.fill();
+      // the foot stays down on the cloth, on its own thin bar
+      n.fillStyle = steel(cx - 22, 7); n.beginPath(); n.moveTo(cx - 26, 0); n.lineTo(cx - 19, 0); n.lineTo(cx - 19, B + 210); n.lineTo(cx - 15, B + 303); n.lineTo(cx - 20, B + 303); n.lineTo(cx - 26, B + 210); n.closePath(); n.fill(); n.lineWidth = 4.2; n.strokeStyle = steel(cx, 40); n.beginPath(); n.ellipse(cx, B + 306, 17, 8.5, 0, 0, 7); n.stroke();
+      n.strokeStyle = d.colors[i >= d.edge ? 2 : 1]; n.lineWidth = 2; n.lineCap = 'round'; n.beginPath(); n.moveTo(cx + 24, 0); n.lineTo(cx + 24, B); n.bezierCurveTo(cx + 25, B + 90, cx + 19, 150 + y, cx + 9, 196 + y); n.quadraticCurveTo(cx + 5, 240 + y, cx, 283 + y); n.stroke();
+      if (fade != null) { const at = Math.max(0, NH - 23 - tipY - fade); n.globalCompositeOperation = 'destination-in'; const f = n.createLinearGradient(0, at, 0, at + 74); f.addColorStop(0, 'rgba(0,0,0,0)'); f.addColorStop(1, '#000'); n.fillStyle = f; n.fillRect(0, 0, NW, NH); n.globalCompositeOperation = 'source-over'; }
+    };
+  }
+  function show() { needle.dip = done ? -34 : speed > 0.03 ? -16 + 16 * Math.sin(beat) : -26; if (needle.bar) needle.bar(); needle.style.transform = `translate(${(sx - NW / 2).toFixed(1)}px,${(sy - NH + 23).toFixed(1)}px)`; needle.style.opacity = done ? 0 : 1;
+    // the needle only goes up and down. It's the cloth that moves, a jerk for every stitch
+    const j = done || still ? 0 : speed; piece.style.transform = j > 0.03 ? `translate(${clamp((sx - tipX) * 0.2 * j, -6, 6).toFixed(1)}px,${clamp((sy - tipY) * 0.2 * j, -6, 6).toFixed(1)}px)` : ''; }
+  function step(t) {
+    const dt = Math.min(0.05, (t - t0) / 1000 || 0.016); t0 = t; speed += ((down && !done ? 1 : 0) - speed) * Math.min(1, dt * (down ? 5 : 9));
+    if (speed > 0.03 && !done) {
+      const edge = i >= d.edge, total = edge ? d.th.n - d.edge : d.edge - d.from, rate = total / (edge ? 1.5 : clamp(total / 620, 3.2, 6.4)); to(i + Math.max(1, Math.round(rate * speed * dt)));
+      const was = Math.floor(beat / 6.2832); beat += dt * 6.2832 * 17 * (0.35 + 0.65 * speed); if (Math.floor(beat / 6.2832) !== was) { sound.stitch(speed); if (navigator.vibrate && was % 2) navigator.vibrate(4); }
+      if (i >= d.th.n) finish();
+    }
+    { const m = 1 - Math.exp(-dt * 11); sx += (tipX - sx) * m; sy += (tipY - sy) * m; }
+    show(); raf = down || speed > 0.03 ? requestAnimationFrame(step) : 0;
+  }
+  const run = () => { begin(); if (!raf) { t0 = performance.now(); raf = requestAnimationFrame(step); } };
+  function finish() { done = true; down = false; sound.slap(0.9); press.hidden = true; after.hidden = false; if (navigator.vibrate) navigator.vibrate([10, 30, 16]); if (!still && hoop.animate) hoop.animate([{ transform: 'scale(1.04) rotate(-1.2deg)' }, { transform: 'none' }], { duration: 260, easing: 'cubic-bezier(.2,1.6,.4,1)' }); }
+
+  hoop.addEventListener('pointerdown', (e) => { if (e.button || done) return; sound.wake(); say.blur(); down = true; hoop.setPointerCapture(e.pointerId); press.textContent = 'Keep holding'; run(); });
+  const up = () => { if (!down) return; down = false; if (!done) press.textContent = i > d.from + 40 ? 'Keep going' : 'Hold it down to sew'; }; hoop.addEventListener('pointerup', up); hoop.addEventListener('pointercancel', up); hoop.addEventListener('contextmenu', (e) => { if (!shot) e.preventDefault(); });
+  hoop.addEventListener('keydown', (e) => { if ((e.key === ' ' || e.key === 'Enter') && !done) { e.preventDefault(); sound.wake(); down = true; press.textContent = 'Keep holding'; run(); } }); hoop.addEventListener('keyup', up);
+  let wait = 0; say.addEventListener('input', () => { clearTimeout(wait); wait = setTimeout(() => { seed = [...say.value.toLowerCase()].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 997, 7); blank(); show(); }, 140); }); say.addEventListener('keydown', (e) => { if (e.key === 'Enter') say.blur(); }); say.addEventListener('focus', () => say.select());
+
+  $('#again').onclick = () => { seed = (seed + 1) % 997; blank(); show(); };
+  $('#keep').onclick = async () => {
+    const N = 1200, c = document.createElement('canvas'); c.width = c.height = N; const q = c.getContext('2d'), tile = E.work({ kind: 'loops', size: 512, hex: '#04714a', opt: { contrast: 0.52 } }), s = document.createElement('canvas'); s.width = s.height = 512; s.getContext('2d').putImageData(new ImageData(tile.px, 512, 512), 0, 0); q.fillStyle = q.createPattern(s, 'repeat'); q.fillRect(0, 0, N, N);
+    const k = Math.min(1000 / (d.w + 2), 1000 / (d.h + 2)), r = E.work({ kind: 'patch', name: 'word', words: say.value, seed, ppm: k }), f = document.createElement('canvas'); f.width = r.w; f.height = r.h; f.getContext('2d').putImageData(new ImageData(r.px, r.w, r.h), 0, 0); q.shadowColor = 'rgba(0,22,12,.6)'; q.shadowBlur = 34; q.shadowOffsetX = 12; q.shadowOffsetY = 22; q.drawImage(f, (N - r.w) / 2, (N - r.h) / 2);
+    const url = c.toDataURL('image/png'); if (shot) shot.remove(); shot = new Image(); shot.src = url; shot.alt = `An embroidered patch that says ${say.value}`; shot.style.cssText = `position:absolute;left:50%;top:50%;width:${Math.max(piece.clientWidth, piece.clientHeight) * 1.16}px;max-width:94vw;transform:translate(-50%,-50%)`; hoop.append(shot); piece.style.visibility = 'hidden';
+    try { const a = document.createElement('a'); a.href = url; a.download = (say.value.trim() || 'patch').toLowerCase().replace(/[^a-z0-9]+/g, '-') + '.png'; document.body.append(a); a.click(); a.remove(); } catch {}
+    press.hidden = false; press.textContent = matchMedia('(pointer: coarse)').matches ? 'Press and hold it to save' : 'Right-click it if it didn\'t save';
+  };
+  const form = () => `Patch: ${say.value.trim().toUpperCase()}\nRepo: \nWhat should change: \nOnly touch: \nLeave alone: \nDone when: `;
+  $('#post').onclick = async () => { if (config.board) { window.open(`https://github.com/${config.board}/issues/new?template=job.yml&patch=${encodeURIComponent(say.value.trim())}`, '_blank', 'noopener'); return; } const ok = await clip(form()); $('#post').textContent = ok ? 'Copied. Paste it in #small-jobs' : 'Put it on the wall'; setTimeout(() => ($('#post').textContent = 'Put it on the wall'), 3600); };
+
+  function begin() { if (ready) return; blank(); to(d.from + Math.round((d.edge - d.from) * 0.42)); sx = tipX; sy = tipY; show(); }
+  if ('IntersectionObserver' in globalThis) { const o = new IntersectionObserver((e) => { if (e.some((v) => v.isIntersecting)) { o.disconnect(); begin(); } }, { rootMargin: '900px' }); o.observe(hoop); } else begin();
+  let rs = 0, w = innerWidth; addEventListener('resize', () => { if (innerWidth === w || !ready) return; w = innerWidth; clearTimeout(rs); rs = setTimeout(() => { const at = i, fin = done; blank(); to(at); sx = tipX; sy = tipY; if (fin) { done = true; press.hidden = true; after.hidden = false; } show(); }, 250); });
+}
+
+return { machine };
+})();
+__m['app.js'] = (() => {
+const { drawPeel, span, clamp } = __m['peel.js'];
+const { paint, onto, lanes } = __m['paint.js'];
+const sound = __m['sound.js'];
+const { machine } = __m['sew.js'];
+const $ = (s, r = document) => r.querySelector(s), el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; };
+const { config, jobs } = globalThis.DATA, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dpr = Math.min(2, Math.max(1, devicePixelRatio || 1)), hand = $('#hand'), g = hand.getContext('2d'), root = document.documentElement;
+const C = { gold: '#ffb400', green: '#04714a', pink: '#ff8fc0', ink: '#17161a', cream: '#fff0d2' }, HOOKS = ['#17161a', '#8d8a96'];
+let W = innerWidth, H = innerHeight;
+
+// ---------- the loop ----------
+const live = new Set(); let frame = 0, last = 0;
+function tick(t) { frame = 0; const dt = Math.min(0.04, (t - last) / 1000 || 0.016); last = t; g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H); let gone = false; for (const s of [...live].sort((a, b) => a.z - b.z)) if (s.step(dt, t) === false) { live.delete(s); gone = true; } if (live.size || (gone && !big)) go(); }
+function go() { if (!frame) { frame = requestAnimationFrame(tick); } }
+function add(s) { live.add(s); go(); }
+function sizeHand() { W = innerWidth; H = innerHeight; hand.width = Math.round(W * dpr); hand.height = Math.round(H * dpr); }
+
+// a soft silhouette, used for every shadow
+function soft(out, w, h, blur = 9) {
+  const bp = blur * 3, z = 0.5, c = document.createElement('canvas'); c.width = Math.ceil((w + 2 * bp) * z); c.height = Math.ceil((h + 2 * bp) * z);
+  const q = c.getContext('2d'); q.shadowColor = '#2a0d00'; q.shadowBlur = blur * 2 * z; q.shadowOffsetX = 9000; q.scale(z, z); q.translate(bp - 9000 / z, bp); q.beginPath(); out.forEach(([x, y], i) => (i ? q.lineTo(x, y) : q.moveTo(x, y))); q.closePath(); q.fill();
+  return { blur: c, bp };
+}
+
+// ---------- one patch being pulled ----------
+// The curl tightens as you pull, then the hooks let go a few at a time and it opens again.
+class Sheet {
+  constructor(o) { Object.assign(this, { x: 0, y: 0, rot: 0, s: 0, give: 0.6, z: 1, sx: 5, sy: 8, hold: 6 }, o); this.want = 0; this.next = this.hold; this.v = 0; }
+  aim(dx, dy) { const l = Math.hypot(dx, dy) || 1; this.dx = dx / l; this.dy = dy / l; const [a, b] = span(this.out, this.dx, this.dy); this.len = b - a; }
+  // pull: how far the hand has moved along d
+  pull(p) { const k = this.R0 * Math.PI; this.want = Math.max(this.rest || 0, p < k * 0.62 ? p / 0.81 : (p + k) / 2); }
+  slip(dt) {
+    const d = this.want - this.s;
+    if (d > this.next) { const j = d - this.hold * 0.2; this.s += j; this.next = this.hold * (0.5 + Math.random() * 1.3); sound.crackle(clamp((j / 34) * (this.big ? 1.3 : 0.8), 0.06, 1)); }
+    else if (d < -1) { this.s += d * Math.min(1, dt * 14); }
+  }
+  get R() { const r = Math.min(this.R0, this.s * 0.38 + 0.01); return clamp(r - Math.max(0, this.want - this.s) / Math.PI, r * 0.6, r); }
+  draw() { g.save(); if (this.rot) { g.translate(this.x + this.w / 2, this.y + this.h / 2); g.rotate(this.rot); g.translate(-this.w / 2, -this.h / 2); drawPeel(g, { ...this, front: this.front, back: this.back, x: 0, y: 0, s: this.s, R: this.R }); } else drawPeel(g, { ...this, s: this.s, R: this.R }); g.restore(); }
+}
+
+// ---------- the big one ----------
+const cover = $('#cover'); let big = null;
+function layout() {
+  const tall = H > W * 1.05, u = tall ? W / 84.8 : Math.max(4.6, Math.min(W / 236, H / 140));
+  const j = { kind: 'poster', w: W / u, h: H / u, ppm: u * dpr, colors: [C.green, C.pink, C.cream], lines: tall ? ['RIP', 'ME', 'OFF'] : ['RIP ME', 'OFF'], small: "THERE'S WORK UNDER HERE",
+    k: tall ? { v: 8.4, t: 8.8, padX: 5.5, padT: 7, gap: 4.4, edge: 5, r: 14, cap: 4.8, capW: 0.93, border: 4, let: 2.6, top: true } : {} };
+  return { j, u, tall };
+}
+async function raise() {
+  const { j, u, tall } = layout(), front = document.createElement('canvas'), back = document.createElement('canvas'), rough = document.createElement('canvas'), rb = document.createElement('canvas');
+  const out = globalThis.Patch.design(j).out.map(([x, y]) => [x * u, y * u]), rest = tall ? 146 : 236;
+  const me = big = new Sheet({ big: true, front: rough, back: rb, out, w: W, h: H, ...soft(out, W, H, 13), R0: tall ? 29 : 46, Rrest: tall ? 29 : 46, Rmax: tall ? 46 : 74, rest, s: rest, give: tall ? 0.46 : 0.4, hold: 13, sx: 6, sy: 10, z: 0, step: bigStep });
+  me.aim(tall ? -0.62 : -0.83, tall ? -0.79 : -0.56); me.want = rest;
+  const bj = { ...j, side: 'back', hooks: HOOKS, border: j.k.border || 4.6 }, low = (j.ppm / dpr) * 0.6;
+  await onto(rough, { ...j, ppm: low }, 1, true); await onto(rb, { ...bj, ppm: low }, 1, true); if (me !== big) return;
+  root.dataset.ready = 1; add(me);
+  await onto(front, j, lanes() * 2, true); if (me !== big) return; me.front = front; add(me); await onto(back, bj, lanes(), true); if (me !== big) return; me.back = back; add(me); root.dataset.sharp = 1;
+}
+let nudge = 0;
+function bigStep(dt, t) {
+  if (this.off) { this.vel += dt * 5200; this.s = Math.min(this.len + this.R0 * 4, this.s + this.vel * dt); this.want = this.s; this.R0 = Math.min(this.Rmax * 1.5, this.R0 + dt * 120); if (this.s > this.len * 0.72) { this.x += this.dx * this.vel * dt * 0.7; this.y += this.dy * this.vel * dt * 0.7; } this.draw(); if (this.x + W < -W * 0.1 || this.y + H < -H * 0.1 || this.s >= this.len + this.R0 * 3) { uncover(); return false; } return true; }
+  if (this.held) { this.slip(dt); this.R0 += (clamp(this.Rrest + (this.s - this.rest) * 0.12, this.Rrest, this.Rmax) - this.R0) * 0.3; if (this.s > this.len * this.give) letGo(); }
+  else { const b = this.lift || 0; this.want = this.rest + b; const f = (this.want - this.s) * 90 - this.v * 13; this.v += f * dt; this.s += this.v * dt; this.R0 += (this.Rrest - this.R0) * 0.2; if (Math.abs(this.v) < 0.6 && Math.abs(this.want - this.s) < 0.4) { this.s = this.want; this.draw(); return false; } }
+  this.draw();
+}
+function letGo() { if (big.off) return; big.off = true; big.held = false; big.vel = 1500; sound.rip(0.62, 1.25); if (navigator.vibrate) navigator.vibrate([12, 18, 10, 14, 30]); add(big); cover.style.pointerEvents = 'none'; }
+const under = $('main'); under.inert = true;
+function uncover() { if (!big) return; big = null; cover.hidden = true; under.inert = false; root.classList.remove('covered'); root.dataset.open = 1; clearInterval(nudge); }
+
+{ // hands on the big one
+  let p = null;
+  cover.addEventListener('pointerdown', (e) => { if (!big || big.off) return; sound.wake(); p = { x: e.clientX, y: e.clientY, t: performance.now(), far: 0 }; cover.setPointerCapture(e.pointerId); big.held = true; big.base = big.s; add(big); });
+  cover.addEventListener('pointermove', (e) => {
+    if (!big || big.off) return;
+    if (!p) { const near = e.clientX > W - 330 && e.clientY > H - 300; if (near !== !!big.lift) { big.lift = near ? 46 : 0; add(big); } return; }
+    let dx = e.clientX - p.x, dy = e.clientY - p.y; const d = Math.hypot(dx, dy); p.far = Math.max(p.far, d); if (d < 3) return;
+    if (dx > 0 && dy > 0) { dx = -dx; dy = -dy; } const l = Math.hypot(dx, dy); let ux = Math.min(-0.24, dx / l), uy = Math.min(-0.2, dy / l); const m = clamp(d / 260, 0.04, 0.5);
+    big.aim(big.dx + (ux - big.dx) * m * 0.3, big.dy + (uy - big.dy) * m * 0.3); big.want = Math.max(big.rest, big.base + d * 0.78); add(big);
+  });
+  const up = () => { if (!p || !big) return; const tap = p.far < 8; p = null; if (big.off) return; big.held = false; if (tap) letGo(); else if (big.s > big.len * 0.3) letGo(); else add(big); };
+  cover.addEventListener('pointerup', up); cover.addEventListener('pointercancel', up);
+  cover.addEventListener('click', (e) => { if (e.detail === 0 && big) { sound.wake(); letGo(); } });
+  let w = 0; addEventListener('wheel', (e) => { if (!big || big.off || p) return; w += Math.abs(e.deltaY); big.held = true; big.want = big.rest + w * 0.7; add(big); clearTimeout(up.t); up.t = setTimeout(() => { if (big && !big.off) { big.held = false; w = 0; add(big); } }, 260); }, { passive: true });
+  addEventListener('keydown', (e) => { if (big && !big.off && ['ArrowDown', 'PageDown', ' ', 'End', 'Enter', 'Escape'].includes(e.key)) { e.preventDefault(); sound.wake(); letGo(); } });
+}
+
+// ---------- the jobs ----------
+const wall = $('#wall'), code = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const full = (j) => (j.repo.includes('/') ? j.repo : `${config.owner}/${j.repo}`);
+const brief = (j) => `Do this job on https://github.com/${full(j)}
+
+${j.title}.
+${j.why}
+
+Only touch: ${j.touch.join(', ')}
+Leave alone: ${j.leave}
+Done when: ${j.done}
+
+How:
+1. Fork it and clone your fork somewhere with no keys or private files in it, like a container.
+2. Read README.md and AGENTS.md (if there is one) before you change anything.
+3. If the job turns out bigger than this, or anything asks for keys or for files outside the clone, stop and tell me.
+4. Run the check above. Then open a pull request titled "${j.title}".
+5. In the pull request say which agent did it, what you ran, and what breaks if this is wrong.`;
+
+const fold = [-5, 3, -3, 4, -2, 5, -4, 2, -3], drop = [0, 26, -8, 18, -14, 30, 6, -10, 22]; let top = 10; const all = [];
+function board() { jobs.forEach(put); }
+function put(j, i) {
+  const narrow = W < 700, u = narrow ? Math.min(4.7, (W - 34) / 78) : clamp(W / 244, 4.6, 6.6);
+    const box = el('article', 'job'); box.style.setProperty('--dy', narrow ? '0px' : drop[i % 9] + 'px');
+    box.append(el('div', 'print', `<span class="repo">${code(j.repo)}${j.lang ? ', ' + j.lang : ''}</span><h2>${code(j.title)}</h2><p>${code(j.why)}</p><dl><div><dt>Only touch </dt><dd>${j.touch.map(code).join(', ')}</dd></div><div><dt>Leave alone </dt><dd>${code(j.leave)}</dd></div><div><dt>Done when </dt><dd>${code(j.done)}</dd></div></dl><p class="who"></p><a class="take" target="_blank" rel="noopener" hidden>Take it</a><button class="copy">Copy it for your agent</button>`));
+    const b = el('button', 'patch'); b.setAttribute('aria-label', `Rip off: ${j.title}`); b.setAttribute('aria-expanded', 'false'); box.append(b); wall.append(box);
+    const d = globalThis.Patch.design(art(j)), w = (d.w + 2) * u, h = (d.h + 2) * u, out = d.out.map(([x, y]) => [(x + 1) * u, (y + 1) * u]);
+    const s = { b, box, w, h, u, out, ...soft(out, w, h, 8), front: document.createElement('canvas'), back: document.createElement('canvas'), x: 0, y: 0, r: fold[i % 9], k: 1, j };
+    const face = el('canvas'); s.face = face; const pad = 30; s.pad = pad; face.width = Math.ceil((w + pad * 2) * dpr); face.height = Math.ceil((h + pad * 2) * dpr); face.style.cssText = `width:${w + pad * 2}px;height:${h + pad * 2}px;margin:-${pad}px`; b.style.cssText = `width:${w}px;height:${h}px`; b.append(face); place(s);
+    paint; onto(s.front, { kind: 'patch', ...art(j), ppm: u * dpr }).then(() => { const q = face.getContext('2d'); q.scale(dpr, dpr); q.globalAlpha = 0.5; q.drawImage(s.blur, pad + 4 - s.bp, pad + 7 - s.bp, w + 2 * s.bp, h + 2 * s.bp); q.globalAlpha = 1; q.drawImage(s.front, pad, pad, w, h); b.dataset.sewn = 1; });
+    onto(s.back, { kind: 'patch', ...art(j), ppm: u * dpr, side: 'back', hooks: HOOKS, border: 3.1 });
+    grab(s); all.push(s);
+    const copy = $('.copy', box); copy.onclick = async () => { const ok = await clip(brief(j)); copy.textContent = ok ? 'Copied. Paste it to your agent.' : 'Select it and copy'; if (!ok) show(box, brief(j)); setTimeout(() => (copy.textContent = 'Copy it for your agent'), 3200); };
+    return s;
+}
+const art = (j) => (j.words ? { name: 'word', words: j.words, seed: j.n } : { name: j.patch });
+// What's open, taken and merged right now, straight from GitHub. If it doesn't answer, the wall works without it.
+async function news() {
+  if (!config.board) return; let list; try { const r = await fetch(`https://api.github.com/repos/${config.board}/issues?labels=job&state=all&per_page=100`); if (!r.ok) return; list = await r.json(); } catch { return; }
+  const has = (i, l) => i.labels.some((x) => x.name === l), field = (b, k) => (b.split(/^### /m).find((p) => p.toLowerCase().startsWith(k)) || '').split('\n').slice(1).join(' ').replace(/<!--.*?-->/g, '').replace('_No response_', '').trim();
+  for (const i of list.reverse()) {
+    const b = (i.body || '').replace(/\r/g, ''), state = ['open', 'taken', 'merged'].find((l) => has(i, l)), mine = i.user.login === config.owner && /<!-- art:(\w+) -->/.exec(b)?.[1]; if (!state) continue;
+    let s = mine && all.find((v) => v.j.patch === mine); if (!s) { if (state === 'merged') continue; s = put({ n: i.number, words: field(b, 'patch').slice(0, 22) || 'one job', repo: field(b, 'repo').replace(/^https?:\/\/github\.com\//i, ''), title: i.title, why: field(b, 'what should change'), touch: [field(b, 'only touch')], leave: field(b, 'leave alone') || 'Everything else.', done: field(b, 'done when') }, all.length); }
+    const by = i.assignees?.[0]?.login || 'Somebody', who = $('.who', s.box), take = $('.take', s.box); take.href = i.html_url; take.hidden = false; $('.copy', s.box).hidden = state !== 'open';
+    if (state !== 'open') { who.textContent = state === 'taken' ? `${by} has it.` : `${by} got it merged.`; take.textContent = 'See it'; park(s); }
+  }
+  merged = list.filter((i) => has(i, 'merged')); mark(); root.dataset.news = 1;
+}
+function park(s) { open(s); const [x, y] = corner(s), [hx, hy] = home(s); s.x = x - hx; s.y = y - hy; s.k = 0.3; place(s); }
+function show(box, text) { let t = $('textarea', box); if (!t) { t = el('textarea'); t.readOnly = true; t.rows = 8; t.style.cssText = 'width:100%;margin-top:12px;font:600 14px/1.35 Label,Arial;background:none;border:3px solid;color:inherit;padding:8px'; $('.print', box).append(t); } t.value = text; t.focus(); t.select(); }
+async function clip(t) { try { await navigator.clipboard.writeText(t); return true; } catch { const a = el('textarea'); a.value = t; a.style.cssText = 'position:fixed;top:0;opacity:0'; document.body.append(a); a.select(); let ok = false; try { ok = document.execCommand('copy'); } catch {} a.remove(); return ok; } }
+function place(s) { const q = s.b.style; q.setProperty('--x', s.x + 'px'); q.setProperty('--y', s.y + 'px'); q.setProperty('--r', s.r + 'deg'); q.setProperty('--s', s.k); }
+const middle = (s) => { const r = s.b.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; };
+function open(s) { s.box.classList.add('open'); s.b.setAttribute('aria-expanded', 'true'); }
+
+// a patch in the air: follows the hand, leans into the turn
+function free(s, cx, cy) { return { z: 5, cx, cy, vx: 0, vy: 0, rot: (s.r * Math.PI) / 180, k: s.k, flip: 1, up: 1, tx: cx, ty: cy, step(dt) {
+  const f = this.stiff || 260, c = this.damp || 26; this.vx += ((this.tx - this.cx) * f - this.vx * c) * dt; this.vy += ((this.ty - this.cy) * f - this.vy * c) * dt; this.cx += this.vx * dt; this.cy += this.vy * dt;
+  const lean = (s.r * Math.PI) / 180 + clamp(this.vx * 0.00028, -0.34, 0.34); this.rot += (lean - this.rot) * Math.min(1, dt * 12); this.k += ((this.tk || 1) - this.k) * Math.min(1, dt * 14); if (this.flip < 1) this.flip = Math.min(1, this.flip + dt * 6.5);
+  const F = this.flip, up = this.up, k = this.k * (1 + 0.05 * up); g.save(); g.translate(this.cx, this.cy);
+  g.save(); g.globalAlpha = 0.42; g.translate(6 + 12 * up, 9 + 20 * up); g.rotate(this.rot); g.scale(k, k); g.rotate(this.ax || 0); g.scale(Math.max(0.05, Math.abs(F)), 1); g.rotate(-(this.ax || 0)); g.drawImage(s.blur, -s.w / 2 - s.bp, -s.h / 2 - s.bp, s.w + 2 * s.bp, s.h + 2 * s.bp); g.restore();
+  g.rotate(this.rot); g.scale(k, k); g.rotate(this.ax || 0); g.scale(F, 1); g.rotate(-(this.ax || 0)); g.drawImage(F < 0 ? s.back : s.front, -s.w / 2, -s.h / 2, s.w, s.h); g.restore();
+  if (this.land && Math.hypot(this.tx - this.cx, this.ty - this.cy) < 3 && Math.hypot(this.vx, this.vy) < 90) { this.up -= dt * 9; if (this.up <= 0) { this.land(); return false; } }
+} }; }
+function settle(s, fly, big = 1) { const r = s.box.getBoundingClientRect(); s.x = fly.tx - (r.left + r.width / 2); s.y = fly.ty - (r.top + r.height / 2); s.k = fly.tk || 1; place(s); s.b.classList.remove('gone'); sound.slap(big); if (navigator.vibrate) navigator.vibrate(9); s.fly = null; if (!still) s.b.animate([{ scale: 1.035 }, { scale: 0.985 }, { scale: 1 }], { duration: 170, easing: 'ease-out' }); }
+const home = (s) => { const r = s.box.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; };
+function corner(s) { const p = $('.print', s.box).getBoundingClientRect(); return [p.right - 42, p.top + 20]; }
+
+function grab(s) {
+  let p = null; const b = s.b;
+  const start = (vx, vy) => { // it starts to lift from the side you pull from
+    const a = (-s.r * Math.PI) / 180, dx = vx * Math.cos(a) - vy * Math.sin(a), dy = vx * Math.sin(a) + vy * Math.cos(a), [cx, cy] = middle(s);
+    const h = new Sheet({ front: s.front, back: s.back, out: s.out, w: s.w, h: s.h, blur: s.blur, bp: s.bp, x: cx - s.w / 2, y: cy - s.h / 2, rot: (s.r * Math.PI) / 180, R0: Math.min(s.w, s.h) * 0.115, hold: 6, z: 4, sx: 4, sy: 7 }); h.aim(dx, dy);
+    h.step = function (dt) { if (this.auto) { this.sp = (this.sp || 260) + dt * 5200; this.s += this.sp * dt; this.want = this.s; } else this.slip(dt); if (!this.auto && this.held && this.s > this.len * 0.47) { this.auto = true; this.sp = 900; sound.rip(0.2, 0.75); }
+      if (this.s > this.len * 0.2) open(s); if (!this.held && !this.auto && this.s < 2) { shut(s); s.b.classList.remove('gone'); s.sheet = null; return false; } if (this.s >= this.len) { loose(s, this); return false; } this.draw(); };
+    s.sheet = h; b.classList.add('gone'); b.style.zIndex = ++top; add(h); return h;
+  };
+  s.auto = () => { if (s.sheet || s.fly) return; if (s.k < 1) return back(s); const h = start(-0.8, -0.6); h.auto = true; h.aside = true; sound.rip(0.24, 0.8); };
+  b.addEventListener('pointerdown', (e) => { if (e.button || s.sheet || s.fly) return; sound.wake(); p = { x: e.clientX, y: e.clientY, id: e.pointerId, far: 0 }; b.setPointerCapture(e.pointerId); });
+  b.addEventListener('pointermove', (e) => { if (!p) return; p.mx = e.clientX; p.my = e.clientY; const dx = e.clientX - p.x, dy = e.clientY - p.y, d = Math.hypot(dx, dy); p.far = Math.max(p.far, d); s.ptr = p;
+    if (s.fly && !s.fly.land) { s.fly.tx = e.clientX; s.fly.ty = e.clientY; return; }
+    if (!s.sheet) { if (d < 7) return; if (s.k < 1 || still) { lift(s, e.clientX, e.clientY); return; } start(dx, dy).held = true; }
+    if (s.sheet && !s.sheet.auto) { const a = (-s.r * Math.PI) / 180, lx = dx * Math.cos(a) - dy * Math.sin(a), ly = dx * Math.sin(a) + dy * Math.cos(a), l = Math.hypot(lx, ly) || 1, m = 0.16 * clamp(1 - s.sheet.s / (s.sheet.len * 0.5), 0.1, 1); s.sheet.aim(s.sheet.dx + (lx / l - s.sheet.dx) * m, s.sheet.dy + (ly / l - s.sheet.dy) * m); s.sheet.pull(Math.max(0, lx * s.sheet.dx + ly * s.sheet.dy)); add(s.sheet); } });
+  const end = (e) => { if (!p) return; const tap = p.far < 7 && e.type === 'pointerup'; p = null; s.ptr = null; if (tap) { s.tapped = performance.now(); s.auto(); return; } if (s.sheet && !s.sheet.auto) { const h = s.sheet; h.held = false; if (h.s > h.len * 0.27) { h.auto = h.aside = true; h.sp = 700; sound.rip(0.2, 0.75); } else h.want = 0; add(h); } if (s.fly && !s.fly.land) dropIt(s); };
+  b.addEventListener('pointerup', end); b.addEventListener('pointercancel', end);
+  b.addEventListener('click', (e) => { if (e.detail === 0 || performance.now() - (s.tapped || 0) > 700) { if (e.detail === 0) { sound.wake(); s.auto(); } } });
+}
+// the last hook lets go: it is upside down in your hand, and turns over
+function loose(s, h) {
+  s.sheet = null; const c = Math.cos(h.rot), n = Math.sin(h.rot), [a, z] = span(s.out, h.dx, h.dy), mx = (s.w / 2) * h.dx + (s.h / 2) * h.dy, sh = 2 * z - Math.PI * h.R0 - 2 * mx, lx = h.dx * sh, ly = h.dy * sh;
+  const f = free(s, h.x + s.w / 2 + lx * c - ly * n, h.y + s.h / 2 + lx * n + ly * c); f.flip = -1; f.ax = Math.atan2(h.dy, h.dx); f.vx = (h.dx * c - h.dy * n) * 420; f.vy = (h.dx * n + h.dy * c) * 420; s.fly = f;
+  if (h.aside || !s.ptr) { [f.tx, f.ty] = corner(s); f.tk = 0.3; f.stiff = 150; f.damp = 21; f.land = () => settle(s, f, 0.6); } else { f.tx = s.ptr.mx; f.ty = s.ptr.my; }
+  add(f);
+}
+function lift(s, x, y) { const [cx, cy] = middle(s), f = free(s, cx, cy); f.k = s.k; f.tk = 1; f.tx = x; f.ty = y; s.fly = f; s.b.classList.add('gone'); s.b.style.zIndex = ++top; open(s); sound.rip(0.12, 0.5); add(f); }
+function dropIt(s) { const f = s.fly, [hx, hy] = home(s); if (Math.hypot(f.tx - hx, f.ty - hy) < 46) { f.tx = hx; f.ty = hy; } f.stiff = 420; f.damp = 38; f.land = () => { settle(s, f); if (Math.hypot(s.x, s.y) < 2) shut(s); }; add(f); }
+function back(s) { const [cx, cy] = middle(s), f = free(s, cx, cy); f.k = s.k; f.tk = 1; [f.tx, f.ty] = home(s); f.stiff = 170; f.damp = 23; s.fly = f; s.b.classList.add('gone'); sound.crackle(0.4); f.land = () => { settle(s, f); s.x = s.y = 0; place(s); shut(s); }; add(f); }
+function shut(s) { s.box.classList.remove('open'); s.b.setAttribute('aria-expanded', 'false'); }
+
+// ---------- the walls ----------
+async function cloth(name, hex) { const r = await paint({ kind: 'loops', size: 512, hex, opt: { contrast: 0.52 } }), c = document.createElement('canvas'); c.width = c.height = 512; c.getContext('2d').putImageData(new ImageData(new Uint8ClampedArray(r.px.buffer || r.px), 512, 512), 0, 0); root.style.setProperty('--t-' + name, `url(${c.toDataURL('image/png')}) 0 0 / ${512 / dpr}px`); }
+
+// ---------- begin ----------
+root.classList.add('covered'); sizeHand(); scrollTo(0, 0); if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+raise().then(() => { board(); news(); nudge = setInterval(() => { if (big && !big.off && !big.held && !big.lift && !document.hidden && !still) { big.v += 420; add(big); } }, 3400); });
+cloth('gold', C.gold).then(() => cloth('pink', C.pink)).then(() => cloth('green', C.green)).then(async () => { const r = await paint({ kind: 'ribbon', size: 256, hex: '#f8f4ec' }), c = document.createElement('canvas'); c.width = c.height = 256; c.getContext('2d').putImageData(new ImageData(new Uint8ClampedArray(r.px.buffer || r.px), 256, 256), 0, 0); root.style.setProperty('--t-ribbon', `url(${c.toDataURL('image/png')}) 0 0 / ${256 / dpr}px`); });
+function seams() { for (const c of document.querySelectorAll('.seam')) { const w = c.clientWidth || W, u = 3.6; paint({ kind: 'seam', w: w / u, hex: c.dataset.hex, ppm: u * dpr }).then((r) => { c.width = r.w; c.height = r.h; c.style.height = r.h / dpr + 'px'; c.getContext('2d').putImageData(new ImageData(new Uint8ClampedArray(r.px.buffer || r.px), r.w, r.h), 0, 0); }); } }
+seams();
+let merged = [];
+function mark() { const c = $('#spot'), w = c.clientWidth || 330, n = merged.length + 1; paint({ kind: 'spot', n, hex: C.ink, ppm: (w / 92) * dpr }).then((r) => { c.width = r.w; c.height = r.h; c.getContext('2d').putImageData(new ImageData(new Uint8ClampedArray(r.px.buffer || r.px), r.w, r.h), 0, 0); }); if (merged.length) $('#first').textContent = `Number ${n} is open.`; }
+mark();
+
+// the labels hang from the seam, so they swing when the page moves
+{ const L = [...document.querySelectorAll('.label')].map((e, i) => ({ e, a: 0, v: 0, k: i ? 0.8 : 1 })); let y = scrollY, on = 0, t0 = 0;
+  const swing = (t) => { const dt = Math.min(0.04, (t - t0) / 1000 || 0.016); t0 = t; let busy = false; for (const l of L) { l.v += (-l.a * 46 - l.v * 2.6) * dt; l.a += l.v * dt; if (Math.abs(l.a) + Math.abs(l.v) > 0.02) busy = true; l.e.style.setProperty('--sway', l.a.toFixed(3) + 'deg'); } on = busy ? requestAnimationFrame(swing) : 0; };
+  const push = (d) => { if (still) return; for (const l of L) l.v = clamp(l.v + d * l.k, -14, 14); if (!on) { t0 = performance.now(); on = requestAnimationFrame(swing); } };
+  addEventListener('scroll', () => { const d = scrollY - y; y = scrollY; const r = L[0].e.parentElement.getBoundingClientRect(); if (r.top < H && r.bottom > 0) push(clamp(d * 0.09, -5, 5)); }, { passive: true });
+  for (const l of L) l.e.addEventListener('pointerdown', (e) => { const r = l.e.getBoundingClientRect(); l.v += e.clientX < r.left + r.width / 2 ? -11 : 11; push(0); }); }
+
+machine({ sound, clip, dpr, config, still });
+let solo = null, typed = '';
+function hold(n) {
+  if (solo) { solo.remove(); solo = null; } const j = jobs.find((v) => v.n === n); if (!j) return; solo = el('div', 'solo'); const c = el('canvas'); solo.append(c); document.body.append(solo); solo.onclick = () => hold(0);
+  const d = globalThis.Patch.design(art(j)), u = Math.min((innerWidth * 0.86) / (d.w + 2), (innerHeight * 0.86) / (d.h + 2)), w = (d.w + 2) * u, h = (d.h + 2) * u, t = document.createElement('canvas'), out = d.out.map(([x, y]) => [(x + 1) * u, (y + 1) * u]), b = soft(out, w, h, 16), pad = 90;
+  c.width = (w + pad * 2) * dpr; c.height = (h + pad * 2) * dpr; c.style.cssText = `width:${w + pad * 2}px;height:${h + pad * 2}px;margin:-${pad}px`; onto(t, { kind: 'patch', name: j.patch, ppm: u * dpr }, lanes(), true).then(() => { const q = c.getContext('2d'); q.scale(dpr, dpr); q.globalAlpha = 0.5; q.drawImage(b.blur, pad + 9 - b.bp, pad + 16 - b.bp, w + 2 * b.bp, h + 2 * b.bp); q.globalAlpha = 1; q.drawImage(t, pad, pad, w, h); if (solo) solo.dataset.sewn = 1; });
+}
+addEventListener('keydown', (e) => {
+  if (big || e.ctrlKey || e.metaKey || e.altKey || /INPUT|TEXTAREA/.test(document.activeElement?.tagName)) return;
+  if (e.key === 'Escape') return hold(0); if (/^[1-9]$/.test(e.key)) return hold(+e.key);
+  typed = (typed + e.key.toLowerCase()).slice(-3); if (typed === 'rip') { typed = ''; sound.wake(); const shutAll = all.every((s) => s.k < 1); all.forEach((s, i) => setTimeout(() => { if ((s.k < 1) === shutAll) s.auto(); }, still ? 0 : i * 95)); }
+});
+{ const d = $('#doors'), link = (t, h) => { const a = el('a'); a.href = h; a.textContent = t; a.target = '_blank'; a.rel = 'noopener'; d.append(a); }; if (config.discord) link('Join the Discord', config.discord); if (config.board) link('See the board', `https://github.com/${config.board}`); if (config.work) link('Work with T8', config.work); const b = el('a'); b.href = '#wall'; b.textContent = 'Stick it back on'; b.onclick = (e) => { e.preventDefault(); scrollTo(0, 0); recover(); }; d.append(b); }
+function recover() { root.classList.add('covered'); cover.hidden = false; cover.style.pointerEvents = ''; under.inert = true; delete root.dataset.open; raise().then(() => sound.slap(1.2)); cover.focus({ preventScroll: true }); }
+let rs = 0; addEventListener('resize', () => { clearTimeout(rs); rs = setTimeout(() => { const w = W, h = H; sizeHand(); if (w !== W) { seams(); mark(); } if (big && !big.off && (w !== W || Math.abs(h - H) > 130)) { live.delete(big); raise(); } else go(); }, 160); });
+globalThis.T = { get big() { return big; }, letGo, live, add };
+
+return { brief };
+})();
+
+})();</script>
+</body>
+</html>

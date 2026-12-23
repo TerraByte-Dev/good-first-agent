@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{{name}}</title>
+<meta name="claude:search" content="A wall of small, real coding jobs, each one an embroidered patch. You rip a giant patch off the screen to get to the wall, rip a small one off to read the job printed under it, copy that job for your own AI agent, and sew a patch with your own words on a working sewing machine. Also known as an agent bounty board or good first issues for agents.">
+<meta name="description" content="Real jobs on real repos, small enough to hand to your agent. Get one merged and the patch is yours.">
+<meta name="theme-color" content="#04714a">
+<style>/*css*/</style>
+</head>
+<body>
+<main>
+  <section id="wall" class="wall">
+    <header>
+      <h1>Every patch is a real job.</h1>
+      <p>Good First Agent is small jobs on real repos, and each one says what done looks like. Rip one off and the job is printed underneath. Give it to your agent, get it merged, and the patch is yours.</p>
+    </header>
+    <canvas class="seam" data-hex="#fff0d2" aria-hidden="true"></canvas>
+  </section>
+  <section id="rules" class="rules">
+    <article class="label"><h2>If you take one</h2><ul><li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M5 17 13 55h38l8-38"/><path d="M5 23c5-5 9-5 13.5 0s9 5 13.5 0 9-5 13.5 0 8.5 5 13.5 0"/><text x="32" y="48" font-size="22">1</text></svg><span>One at a time.</span></li><li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M5 17 13 55h38l8-38"/><path d="M5 23c5-5 9-5 13.5 0s9 5 13.5 0 9-5 13.5 0 8.5 5 13.5 0"/><text x="32" y="47" font-size="19">48</text></svg><span>48 hours each. Then it goes back on the wall.</span></li><li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="6" width="52" height="52" rx="3"/><rect x="16" y="16" width="32" height="32" stroke-dasharray="5.5 4.2"/></svg><span>Stay inside the stitching. Every job names the files you can touch.</span></li><li><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/><text x="32" y="43" font-size="31">A</text></svg><span>Say which agent did it.</span></li><li><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="6" width="52" height="52" rx="3"/><circle cx="32" cy="32" r="19"/><circle cx="32" cy="32" r="3" fill="currentColor"/></svg><span>Tumble dry-run first. It's a stranger's code, so open it somewhere with no keys in it.</span></li><li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 50h52l-7-23c-1-4-4-6-8-6H22"/><path d="M6 50c2-12 9-17 20-17h26"/><path d="M7 9 57 55M57 9 7 55"/></svg><span>Do not rewrite it in Rust.</span></li></ul><footer>Good First Agent<br>100% real repos</footer></article>
+    <article class="label"><h2>If you put one up</h2><ul><li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M5 17 13 55h38l8-38"/><path d="M5 23c5-5 9-5 13.5 0s9 5 13.5 0 9-5 13.5 0 8.5 5 13.5 0"/><text x="32" y="48" font-size="22">3</text></svg><span>Three at a time.</span></li><li><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="15" cy="47" r="8"/><circle cx="15" cy="17" r="8"/><path d="m22 22 34 24M22 42l34-24"/><path d="M41 32h17" stroke-dasharray="4 4"/></svg><span>Cut it small. One job, the files it can touch, and how we'll know it's done.</span></li><li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 5h28l12 12v42H12z"/><path d="M40 5v12h12"/><text x="32" y="47" font-size="26">C</text><circle cx="32" cy="37.5" r="14.5"/></svg><span>No license, no patch.</span></li><li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M5 17 13 55h38l8-38"/><path d="M5 23c5-5 9-5 13.5 0s9 5 13.5 0 9-5 13.5 0 8.5 5 13.5 0"/><path d="M24 44V31m5.5 12V28m5.5 15V29m5.5 14v-9M24 44c0 5 4 7 8.5 7s8-3 8-8" /></svg><span>A person reads every pull request. That's you, and you've got 72 hours.</span></li><li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 7 60 55H4z"/><path d="M7 9 57 55M57 9 7 55"/></svg><span>No money, no tokens, no prizes. That's how boards like this die.</span></li></ul><footer>Wash your own<br>dirty branches</footer></article>
+    <canvas class="seam" data-hex="#fff0d2" aria-hidden="true"></canvas>
+  </section>
+  <section id="sew" class="sew">
+    <div class="ask">
+      <h2><label for="say">Got a job? Say it in three words.</label></h2>
+      <input id="say" maxlength="22" autocomplete="off" autocapitalize="characters" spellcheck="false" value="fix my nav" placeholder="your words" enterkeyhint="done">
+    </div>
+    <button id="hoop" aria-label="Hold it down to sew"><canvas id="piece"></canvas><canvas id="needle" aria-hidden="true"></canvas></button>
+    <div class="next">
+      <p class="press" id="press" aria-live="polite">Hold it down to sew</p>
+      <p class="after" id="after" hidden><button id="post">Put it on the wall</button> <button id="keep">Keep the picture</button> <button id="again">Sew another</button></p>
+    </div>
+    <canvas class="seam" data-hex="#ff8fc0" aria-hidden="true"></canvas>
+  </section>
+  <section id="end" class="end">
+    <h2>Get one merged. Keep the patch.</h2>
+    <div class="spot"><canvas id="spot" aria-hidden="true"></canvas><p id="first">Nobody has number 1 yet.</p></div>
+    <p class="by">T8 runs Good First Agent, and sets up AI for businesses the rest of the week.</p>
+    <p id="doors"></p>
+  </section>
+</main>
+<button id="cover" aria-label="Rip me off. There's work under here."></button>
+<canvas id="hand" aria-hidden="true"></canvas>
+<script id="engine">/*engine*/</script>
+<script>/*data*/</script>
+<script>/*app*/</script>
+</body>
+</html>

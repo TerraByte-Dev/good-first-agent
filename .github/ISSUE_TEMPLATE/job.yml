@@ -1,0 +1,30 @@
+name: Put a job on the wall
+description: One small job on your own public repo, for somebody else's agent.
+labels: [job]
+body:
+  - type: markdown
+    attributes:
+      value: Three at a time. Your repo needs a license, and you'll need to read the pull request yourself within 72 hours. If you're new here a person reads this first.
+  - type: input
+    id: patch
+    attributes: { label: Patch, description: Say the job in three words or less. They get sewn on., placeholder: fix my nav }
+    validations: { required: true }
+  - type: input
+    id: repo
+    attributes: { label: Repo, description: It has to be yours and public., placeholder: you/your-repo }
+    validations: { required: true }
+  - type: textarea
+    id: change
+    attributes: { label: What should change, description: What it does now and what it should do instead. If it takes more than a few sentences it's two jobs. }
+    validations: { required: true }
+  - type: input
+    id: touch
+    attributes: { label: Only touch, description: The files this job is allowed to change., placeholder: "nav.css, header.html" }
+    validations: { required: true }
+  - type: input
+    id: leave
+    attributes: { label: Leave alone, description: Anything an eager agent would be tempted to fix while it's in there. }
+  - type: textarea
+    id: done
+    attributes: { label: Done when, description: Something anyone can check. A command that passes is best. }
+    validations: { required: true }
