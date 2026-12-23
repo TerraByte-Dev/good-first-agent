@@ -43,7 +43,7 @@ live('a job from post to merged', async (w) => {
 live('one at a time, and quiet jobs come back', async (w) => {
   const a = await w.post('me', form(), 'OWNER'), b = await w.post('me', form(), 'OWNER'); await w.say(a, 'ada', '/take'); await w.say(b, 'ada', '/take'); assert.equal(stateOf(b), 'open'); assert.match(w.last(b), /one at a time. You still have #1/);
   await w.sweep(T + 47 * HOUR); assert.equal(stateOf(a), 'taken'); await w.sweep(T + 49 * HOUR); assert.equal(stateOf(a), 'open'); assert.deepEqual(a.assignees, []); await w.say(b, 'ada', '/take'); assert.equal(stateOf(b), 'taken'); await w.say(b, 'ada', '/drop'); assert.equal(stateOf(b), 'open');
-  await w.say(b, 'bo', '/take'); assert.deepEqual(b.assignees, ['bo']); w.prs['sam/notes'] = [{ user: { login: 'bo' }, created_at: new Date(T - 90 * HOUR).toISOString(), state: 'closed', merged_at: 'x', html_url: 'old' }]; await w.sweep(T + 1 * HOUR); assert.equal(stateOf(b), 'taken', 'an old merged pull request does not count');
+  await w.say(b, 'bo', '/take'); assert.deepEqual(b.assignees, ['bo']); w.prs['sam/notes'] = [{ user: { login: 'bo' }, created_at: new Date(T - 0.6 * HOUR).toISOString(), state: 'closed', merged_at: 'x', html_url: 'old' }]; await w.sweep(T + 1 * HOUR); assert.equal(stateOf(b), 'taken', 'an old merged pull request does not count');
 });
 live('it does not fall for tricks', async (w) => {
   const i = await w.post('me', form({ 'What should change': 'Fix it.\n```\n@everyone hello' }), 'OWNER'); await w.say(i, 'mal', 'hi <!-- referee {"take":{"by":"mal","at":0,"until":9e15}} -->'); await w.say(i, 'ada', '/take'); assert.equal(w.last(i).match(/```/g).length, 2, 'job text cannot break out of its box');

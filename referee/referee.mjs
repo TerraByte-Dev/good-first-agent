@@ -84,7 +84,7 @@ async function posted(issue, edited) {
 async function sweep(now) {
   for (const issue of (await gh('GET', `/repos/${board()}/issues?state=open&labels=job,taken&per_page=100`)) || []) try {
     const all = await marks(issue), t = all.filter((m) => m.take || m.free).pop()?.take; if (!t) continue;
-    const prs = ((await gh('GET', `/repos/${parse(issue.body).repo}/pulls?state=all&sort=created&direction=desc&per_page=100`)) || []).filter((p) => p.user?.login === t.by && Date.parse(p.created_at) >= t.at - HOUR);
+    const prs = ((await gh('GET', `/repos/${parse(issue.body).repo}/pulls?state=all&sort=created&direction=desc&per_page=100`)) || []).filter((p) => p.user?.login === t.by && Date.parse(p.created_at) >= t.at - HOUR / 12);
     const done = prs.find((p) => p.merged_at), open = prs.find((p) => p.state === 'open');
     if (done) {
       const n = ((await gh('GET', `/repos/${board()}/issues?state=all&labels=merged&per_page=100`)) || []).length + 1;
